@@ -1,3 +1,4 @@
+import { readRange, inRange, clippedRange } from './selection.js';
 import { alignedPower, visibleValue, csvText } from './model.js';
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -6,15 +7,32 @@ const colors={cn24:'var(--cohort-cn24)',cn25:'var(--cohort-cn25)',cn26:'var(--co
 const cohortNames={cn24:'CN 2024 · 重新加權',cn25:'CN 2025',cn26:'CN 2026 · 各測試日',tour26:'TOUR 2026 · 同批'};
 let data, selected='reacto', sort='aligned', direction=1;
 let lock=false;
+let selectionPainters=[], brushing=false;
+const rangeKeys=['xmin','xmax','ymin','ymax'];
 async function start(){
  const response=await fetch('./data.json'); if(!response.ok) throw new Error('資料載入失敗');
  data=await response.json();
  $('source-list').innerHTML=data.sources.map(s=>`<article class="source"><div><h3>${esc(s.title)}</h3><small>${esc(s.kind)}</small><a href="${esc(s.url)}" target="_blank" rel="noopener">原始來源 ↗</a></div><p>${esc(s.method)}</p></article>`).join('');
  $('coverage').innerHTML=data.coverage.map(s=>`<p><b>${esc(s.model)} · ${esc(s.status)}</b><br>${esc(s.detail)} <a href="${esc(s.url)}" target="_blank" rel="noopener">核對原文 ↗</a></p>`).join('');
- for(const id of ['dataset','metric','search','labels','errors','tw']) $(id).addEventListener(id==='search'?'input':'change',()=>{lock=false;render();});
- document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{direction=sort===b.dataset.sort?-direction:1;sort=b.dataset.sort;renderTable(records());}));
+ for(const id of ['dataset','metric','search','labels','errors','tw']) $(id).addEventListener(id==='search'?'input':'change',()=>{lock=false;if(id==='dataset'||id==='metric')clearRange(false);render();});
+ document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{direction=sort===b.dataset.sort?-direction:1;sort=b.dataset.sort;renderTable(records());updateRange();}));
  $('download').addEventListener('click',download);
+ for(const key of rangeKeys)$('range-'+key).addEventListener('input',updateRange);
+ $('clear-range').addEventListener('click',()=>clearRange());
+ $('brush-toggle').checked=window.matchMedia('(pointer:fine)').matches;
+ $('brush-toggle').addEventListener('change',()=>document.querySelectorAll('#charts svg').forEach(svg=>svg.classList.toggle('brush-enabled',$('brush-toggle').checked)));
  render();
+}
+function currentRange(){return readRange(Object.fromEntries(rangeKeys.map(key=>[key,$('range-'+key).value])));}
+function clearRange(update=true){for(const key of rangeKeys)$('range-'+key).value='';if(update)updateRange();}
+function updateRange(){
+ const range=currentRange();
+ for(const paint of selectionPainters)paint(range);
+ const ds=records(),points=ds.filter(d=>Number.isFinite(d.weight)&&Number.isFinite(value(d)));
+ const matched=points.filter(d=>inRange(d.weight,value(d),range));
+ $('range-status').classList.toggle('range-error',!range.valid);
+ $('range-status').textContent=!range.valid?'下限不得大於上限，且須為有效數字。':range.active?`範圍內 ${matched.length} / ${points.length} 筆受測紀錄（含邊界）。${$('tw').checked?'參考重量情境不計入筆數。':''}`:'可只設定其中一軸；空白表示不限。切換資料組或測試配置會清除範圍。';
+ document.querySelectorAll('#rows tr').forEach(row=>{const d=ds.find(d=>d.id===row.dataset.id);row.classList.toggle('range-match',!!d&&inRange(d.weight,value(d),range));});
 }
 function metric(){return $('metric').value;}
 function mode(){return $('dataset').value;}
@@ -34,12 +52,12 @@ function render(){
  $('legend').innerHTML=groups.map(g=>`<span><i style="background:${colors[g]}"></i>${esc(currentMode==='cn24'?'CN 2024 · 原始等權':cohortNames[g])}</span>`).join('')+($('tw').checked?'<span>○ 參考重量情境（非實測）</span>':'');
  const pts=ds.filter(d=>Number.isFinite(value(d))&&Number.isFinite(d.weight));
  $('count').textContent=`${ds.length} 筆紀錄 / ${pts.length} 筆圖表資料`;
- $('charts').innerHTML='';
+ $('charts').innerHTML='';selectionPainters=[];
  if(currentMode==='cn26'){
   for(const d of ds) chart([d],`${d.model} · 獨立測試日`);
  }else chart(ds,'');
  $('empty').hidden=ds.some(d=>Number.isFinite(d.raw[m])||Number.isFinite(d.saving[m]));
- renderTable(ds);
+ renderTable(ds);updateRange();
  const d=ds.find(d=>d.id===selected)||ds[0];if(d)select(d);else $('detail').innerHTML='<h3>無符合紀錄</h3><p>請清除搜尋或選擇其他資料組。</p>';
 }
 function chart(ds,title){
@@ -58,16 +76,45 @@ function chart(ds,title){
  for(let i=0;i<=5;i++){let x=xmin+(xmax-xmin)*i/5;html+=`<line x1="${X(x)}" x2="${X(x)}" y1="${T}" y2="${H-B}" stroke="var(--grid)" stroke-dasharray="3 5"/><text x="${X(x)}" y="${H-B+23}" text-anchor="middle">${x.toFixed(2)}</text>`;}
  for(let i=0;i<=5;i++){let y=ymin+(ymax-ymin)*i/5;html+=`<line x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--grid)" stroke-dasharray="3 5"/><text x="${L-12}" y="${Y(y)+4}" text-anchor="end">${y.toFixed(1)}</text>`;}
  html+=`<path d="M${L} ${T}V${H-B}H${W-R}" fill="none" stroke="var(--axis)"/><text x="${W/2}" y="${H-7}" text-anchor="middle">整車重量 kg</text>`;
+ html+=`<rect class="range-shade" pointer-events="none" visibility="hidden" fill="var(--range-color)" fill-opacity=".12" stroke="var(--range-color)" stroke-opacity=".8" stroke-width="1.2"/>`;
  const occupied=[];
  plotted.forEach((d,i)=>{
   const x=X(d.weight),y=Y(value(d)),c=colors[d.cohort],err=errs[i];
   if(err)html+=`<path d="M${x} ${Y(value(d)-err)}V${Y(value(d)+err)}m-4 0h8M${x-4} ${Y(value(d)-err)}h8" stroke="${c}" fill="none" opacity=".8"/>`;
-  html+=`<g class="point" data-point="${esc(d.id)}" tabindex="0" role="button" aria-label="${esc(d.model)}，${fmt(d.weight)} kg，${fmt(value(d))} W"><title>${esc(d.model)} | ${esc(d.spec)} | ${fmt(d.weight)} kg | ${fmt(value(d))} W | ${esc(d.weightNote)}</title><circle class="halo" cx="${x}" cy="${y}" r="11" fill="none" stroke="${c}" opacity="${d.id===selected?1:0}"/><circle cx="${x}" cy="${y}" r="6" fill="${c}" stroke="var(--paper)" stroke-width="1.5"/></g>`;
+  html+=`<g class="point" data-point="${esc(d.id)}" tabindex="0" role="button" aria-label="${esc(d.model)}，${fmt(d.weight)} kg，${fmt(value(d))} W"><title>${esc(d.model)} | ${esc(d.spec)} | ${fmt(d.weight)} kg | ${fmt(value(d))} W | ${esc(d.weightNote)}</title><circle class="range-ring" cx="${x}" cy="${y}" r="9" fill="none" stroke="var(--range-color)" stroke-width="1.5" visibility="hidden"/><circle class="halo" cx="${x}" cy="${y}" r="11" fill="none" stroke="${c}" opacity="${d.id===selected?1:0}"/><circle cx="${x}" cy="${y}" r="6" fill="${c}" stroke="var(--paper)" stroke-width="1.5"/></g>`;
   if($('labels').checked){const tw=d.short.length*6.8;let candidates=[[10,-11],[10,19],[-tw-10,-11],[-tw-10,20],[10,-27],[-tw-10,-27],[10,34]];const pos=candidates.find(([dx,dy])=>x+dx>=L&&x+dx+tw<W-R&&y+dy>T&&y+dy<H-B-5&&!occupied.some(o=>x+dx<o.x+o.w+3&&x+dx+tw>o.x-3&&y+dy-11<o.y+3&&y+dy>o.y-11));if(pos){const[dx,dy]=pos;occupied.push({x:x+dx,y:y+dy,w:tw});html+=`<text x="${x+dx}" y="${y+dy}" pointer-events="none" style="font-size:12px;fill:${c}">${esc(d.short)}</text>`;}}
  });
  if(scenario)html+=`<g><title>Reacto 台灣 7.50 kg 情境；沿用另一配置風阻，不是實測點</title><path d="M${X(7.5)} ${Y(value(scenario))}H${X(scenario.weight)}" stroke="${colors.cn25}" stroke-dasharray="3 3"/><circle cx="${X(7.5)}" cy="${Y(value(scenario))}" r="7" fill="var(--paper)" stroke="${colors.cn25}" stroke-width="2"/><text x="${X(7.5)+10}" y="${Y(value(scenario))+26}" style="fill:${colors.cn25}">Reacto 7.50 kg 情境</text></g>`;
  panel.innerHTML+=html+'</svg>';$('charts').append(panel);
- panel.querySelectorAll('[data-point]').forEach(p=>{const d=plotted.find(d=>d.id===p.dataset.point);p.addEventListener('pointerenter',()=>{if(!lock)select(d);});p.addEventListener('focus',()=>select(d));p.addEventListener('click',()=>select(d,true));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(d,true);}});});
+ const svg=panel.querySelector('svg');
+ svg.classList.toggle('brush-enabled',$('brush-toggle').checked);
+ const shade=svg.querySelector('.range-shade');
+ selectionPainters.push(range=>{
+  const area=clippedRange(range,{xmin,xmax,ymin,ymax});
+  shade.setAttribute('visibility',area?'visible':'hidden');
+  if(area){shade.setAttribute('x',X(area.xmin));shade.setAttribute('y',Y(area.ymax));shade.setAttribute('width',Math.max(.8,X(area.xmax)-X(area.xmin)));shade.setAttribute('height',Math.max(.8,Y(area.ymin)-Y(area.ymax)));}
+  for(const point of svg.querySelectorAll('[data-point]')){const d=plotted.find(d=>d.id===point.dataset.point);point.querySelector('.range-ring').setAttribute('visibility',inRange(d.weight,value(d),range)?'visible':'hidden');}
+ });
+ let drag=null;
+ const location=e=>{const matrix=svg.getScreenCTM();if(!matrix)return null;const point=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());return {x:Math.max(L,Math.min(W-R,point.x)),y:Math.max(T,Math.min(H-B,point.y)),inside:point.x>=L&&point.x<=W-R&&point.y>=T&&point.y<=H-B};};
+ const dragRange=point=>{
+  const x1=xmin+(drag.start.x-L)/pw*(xmax-xmin),x2=xmin+(point.x-L)/pw*(xmax-xmin);
+  const y1=ymax-(drag.start.y-T)/ph*(ymax-ymin),y2=ymax-(point.y-T)/ph*(ymax-ymin);
+  const bounds={xmin:Math.floor(Math.min(x1,x2)*100)/100,xmax:Math.ceil(Math.max(x1,x2)*100)/100,ymin:Math.floor(Math.min(y1,y2)*100)/100,ymax:Math.ceil(Math.max(y1,y2)*100)/100};
+  for(const key of rangeKeys)$('range-'+key).value=bounds[key].toFixed(2);
+  updateRange();
+ };
+ svg.addEventListener('pointerdown',e=>{
+  if(!$('brush-toggle').checked||e.button!==0||e.target.closest('.point'))return;
+  const start=location(e);if(!start?.inside)return;
+  e.preventDefault();drag={start,id:e.pointerId,previous:rangeKeys.map(key=>$('range-'+key).value),moved:false};brushing=true;svg.setPointerCapture(e.pointerId);
+ });
+ svg.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;const point=location(e);if(!point)return;if(Math.hypot(point.x-drag.start.x,point.y-drag.start.y)>4)drag.moved=true;if(drag.moved)dragRange(point);});
+ svg.addEventListener('pointerup',e=>{if(!drag||drag.id!==e.pointerId)return;const point=location(e);if(drag.moved&&point)dragRange(point);svg.releasePointerCapture(e.pointerId);drag=null;brushing=false;});
+ const cancelDrag=()=>{if(!drag)return;rangeKeys.forEach((key,i)=>$('range-'+key).value=drag.previous[i]);drag=null;brushing=false;updateRange();};
+ svg.addEventListener('pointercancel',cancelDrag);svg.addEventListener('lostpointercapture',cancelDrag);
+ svg.addEventListener('keydown',e=>{if(e.key==='Escape')cancelDrag();});
+ panel.querySelectorAll('[data-point]').forEach(p=>{const d=plotted.find(d=>d.id===p.dataset.point);p.addEventListener('pointerenter',()=>{if(!lock&&!brushing)select(d);});p.addEventListener('focus',()=>select(d));p.addEventListener('click',()=>select(d,true));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(d,true);}});});
 }
 function sorted(ds){const m=metric();return [...ds].sort((a,b)=>{const get=d=>sort==='raw'?d.raw[m]:sort==='saving'?d.saving[m]:sort==='aligned'?alignedPower(d,m,data.baseline2025):d[sort];let av=get(a),bv=get(b);if(av==null)return bv==null?0:1;if(bv==null)return -1;return (typeof av==='string'?av.localeCompare(bv):(av-bv))*direction;});}
 function renderTable(ds){const m=metric();$('rows').innerHTML=sorted(ds).map(d=>`<tr data-id="${esc(d.id)}" class="${d.id===selected?'selected':''}"><td><button class="row-select" style="border:0;background:none;padding:0;text-align:left;font-size:inherit;font-weight:600">${esc(d.model)}</button><span class="row-sub">${esc(cohortNames[d.cohort])}</span></td><td>${fmt(d.weight)}</td><td>${fmt(d.raw[m])}</td><td>${fmt(d.saving[m])}</td><td>${fmt(alignedPower(d,m,data.baseline2025))}</td><td>${esc(d.spec)}<span class="row-sub">${esc(d.weightNote)}</span></td><td><a href="${esc(source(d.source).url)}" target="_blank" rel="noopener">測試 ↗</a><br><a href="${esc(d.weightSource)}" target="_blank" rel="noopener">重量 ↗</a></td></tr>`).join('');$('rows').querySelectorAll('tr').forEach(tr=>tr.addEventListener('click',e=>{if(e.target.closest('a'))return;lock=true;select(ds.find(d=>d.id===tr.dataset.id));}));}

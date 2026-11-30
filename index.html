@@ -28,6 +28,16 @@
 <button id="download" class="outline">匯出 CSV</button>
 </div>
 <div class="options"><label><input id="labels" type="checkbox" checked> 顯示車款名稱</label><label><input id="errors" type="checkbox"> 顯示測試重複性範圍</label><label><input id="tw" type="checkbox"> 顯示 Reacto 台灣 7.50 kg 參考情境</label></div>
+<fieldset class="range-controls">
+<legend>範圍標示</legend>
+<div class="range-fields">
+<div class="axis-range"><span>X 軸重量（kg）</span><label><span class="sr-only">X 軸重量下限</span><input id="range-xmin" type="number" step="any" placeholder="下限"></label><span>至</span><label><span class="sr-only">X 軸重量上限</span><input id="range-xmax" type="number" step="any" placeholder="上限"></label></div>
+<div class="axis-range"><span>Y 軸風阻（W）</span><label><span class="sr-only">Y 軸風阻下限</span><input id="range-ymin" type="number" step="any" placeholder="下限"></label><span>至</span><label><span class="sr-only">Y 軸風阻上限</span><input id="range-ymax" type="number" step="any" placeholder="上限"></label></div>
+<label class="brush-option"><input id="brush-toggle" type="checkbox"> 拖曳框選</label>
+<button id="clear-range" class="outline" type="button">清除範圍</button>
+</div>
+<p id="range-status" class="range-status" aria-live="polite">可只設定其中一軸；空白表示不限。切換資料組或測試配置會清除範圍。</p>
+</fieldset>
 <p id="cohort-note" class="notice"></p><div id="legend" class="legend"></div>
 <div class="plot-layout"><div id="charts"></div><aside id="detail" aria-live="polite"></aside></div>
 <p class="chart-help">左下方表示重量及風阻較低。滑過、點選或以鍵盤選取資料點可查看詳情。手機圖表可左右滑動。誤差線為測試重複性範圍，非統計信賴區間。</p>

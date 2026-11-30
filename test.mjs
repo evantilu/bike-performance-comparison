@@ -29,3 +29,25 @@ test('CSV preserves quotes, newlines, zeros and formula-like model names safely'
  assert.equal(csvText([{model:'A,"B"\nC',raw:0,missing:null}]),'"model","raw","missing"\r\n"A,""B""\nC","0",""');
  assert.ok(csvText([{model:'=1+1'}]).includes("'=1+1"));
 });
+
+test('range selection supports each axis independently, inclusive boundaries and missing values',async()=>{
+ const {readRange,inRange,clippedRange}=await import('./selection.js');
+ const xOnly=readRange({xmin:'7.5',xmax:'7.8'});
+ assert.equal(inRange(7.5,280,xOnly),true);
+ assert.equal(inRange(7.8,999,xOnly),true);
+ assert.equal(inRange(7.81,280,xOnly),false);
+ assert.equal(inRange(null,280,xOnly),false);
+ const both=readRange({xmin:'7.5',xmax:'7.8',ymin:'280',ymax:'282'});
+ assert.equal(inRange(7.8,282,both),true);
+ assert.equal(inRange(7.8,282.01,both),false);
+ assert.equal(inRange(7.7,280,readRange({})),false);
+ assert.deepEqual(clippedRange(xOnly,{xmin:6,xmax:9,ymin:270,ymax:290}),{xmin:7.5,xmax:7.8,ymin:270,ymax:290});
+ assert.equal(clippedRange(readRange({xmin:10}),{xmin:6,xmax:9,ymin:270,ymax:290}),null);
+});
+test('invalid or reversed range has no selected points',async()=>{
+ const {readRange,inRange,clippedRange}=await import('./selection.js');
+ for(const values of [{xmin:8,xmax:7},{ymin:290,ymax:280},{xmin:'bad'},{ymax:Infinity}]){
+  const range=readRange(values);assert.equal(range.valid,false);assert.equal(inRange(7.5,285,range),false);
+  assert.equal(clippedRange(range,{xmin:6,xmax:9,ymin:270,ymax:290}),null);
+ }
+});
