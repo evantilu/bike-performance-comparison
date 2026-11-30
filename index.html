@@ -1,11 +1,54 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="有原始出處與校正依據的公路車空力 × 重量互動比較。Cyclingnews、TOUR 分開呈現，清楚區分實測與換算。"><title>Aero × Weight — 公路車性能探索器</title><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
-<body><header><a class="brand" href="#">A/W <span>THE BIKE PERFORMANCE INDEX</span></a><nav><a href="#explore">探索</a><a href="#audit">數據更正</a><a href="#sources">來源與方法</a><a href="https://github.com/evantilu/bike-performance-comparison">GitHub ↗</a></nav></header>
-<main><section class="hero"><div class="eyebrow">INDEPENDENT TESTS · TRACEABLE NUMBERS</div><h1>快，與輕。<br><em>放在同一張圖裡看。</em></h1><p>外型不替數據說話。從風洞實測探索公路車的空力與重量，<br class="desktop">讓每一個點，都有配置、條件與出處。</p><div class="hero-meta"><span>2024—2026</span><span>CYCLINGNEWS + TOUR</span><span>核對日 2026.11.30</span></div></section>
-<section id="explore" class="explorer"><div class="section-title"><div><span class="eyebrow">01 / EXPLORE</span><h2>你的性能座標</h2></div><div id="count" class="count"></div></div>
-<div class="controls"><label>比較資料組<select id="dataset"><option value="aligned">Cyclingnews · 跨年基準校正</option><option value="cn24">Cyclingnews 2024 · 原始測試</option><option value="cn25">Cyclingnews 2025 · 原始測試</option><option value="cn26">Cyclingnews 2026 · 各次測試分圖</option><option value="tour26">TOUR 2026 · 同批測試</option></select></label><label>空力配置<select id="metric"><option value="rider">含騎士 / TOUR 腿部模型</option><option value="bike">純車 · 原配輪組</option><option value="wheels">純車 · 統一 ENVE 輪組</option></select></label><label>搜尋車款<input id="search" type="search" placeholder="LOOK、Reacto、AD9…"></label><button id="download" class="outline">下載本組 CSV ↓</button></div>
-<div class="options"><label><input id="labels" type="checkbox" checked> 車款標籤</label><label><input id="errors" type="checkbox"> 測試重複性範圍</label><label><input id="tw" type="checkbox"> 額外顯示 Reacto 台灣 7.50 kg 情境</label></div><p id="cohort-note" class="notice"></p><div id="legend" class="legend"></div>
-<div class="plot-layout"><div id="charts"></div><aside id="detail" aria-live="polite"></aside></div><p class="chart-help">↙ 越靠左下方，越輕、風阻越低。滑過、鍵盤聚焦或點選圓點查看詳情；手機可直接點選。誤差線不代表統計信賴區間。手機圖表可左右滑動。</p>
-<div class="table-head"><h3>把每個數字攤開看</h3><span>點欄名排序 · 表格可橫向捲動</span></div><div class="table-wrap"><table><thead><tr><th><button data-sort="model">受測車款 ↕</button></th><th><button data-sort="weight">重量 kg ↕</button></th><th><button data-sort="raw">原始風阻 W ↕</button></th><th><button data-sort="saving">加權省瓦 W ↕</button></th><th><button data-sort="aligned">校正等效 W ↕</button></th><th>配置與重量出處</th><th>原始來源</th></tr></thead><tbody id="rows"></tbody></table></div><div id="empty" class="notice" hidden>這個配置尚無可核實數據，請切換配置。缺值不以估算補齊。</div></section>
-<section id="audit"><div class="section-title"><div><span class="eyebrow">02 / THE AUDIT</span><h2>LOOK 的 286，怎麼變成 282？</h2></div><span class="tag">已更正</span></div><div class="audit-grid"><article><span class="number">286.29 <small>W</small></span><h3>2024 原始值</h3><p>304.67 − 18.38 = 286.29。含騎士、40 km/h、七個偏航角等權平均，是原始 2024 測試口徑。</p></article><article class="invalid"><span class="number">282.32 <small>W</small></span><h3>上一版的無效換算</h3><p>300.70 − 18.38 = 282.32。2025 基準搭配 2024 未加權差值，混用了統計口徑，不能當成跨年校正值或實測值。</p></article><article><span class="number">283.95 <small>W</small></span><h3>以 2025 基準表示的等效值</h3><p>原作者 2025 合併圖重新加權後，LOOK 省 16.75 W。300.70 − 16.75 = 283.95。這是有條件的比較座標，並非重新量測。</p></article></div><p class="method-link">依據：<a href="https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/">2024 原測試</a>、<a href="https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-2024-and-2025-tests-combined">2025 方法與合併圖</a>、<a href="https://flo.uri.sh/visualisation/24842958/embed">作者含人加權圖原始資料</a>。LOOK RS2 為本工具對前代的辨識標籤；2024 原文稱 LOOK 795 Blade RS。</p></section>
-<section id="sources"><div class="section-title"><div><span class="eyebrow">03 / EVIDENCE & LIMITS</span><h2>有出處，才有比較。</h2></div></div><div class="method-grid"><article><h3>跨年校正有條件</h3><p>Cyclingnews 以同一台 Émonda ALR 作橋接。2024 的七角度等權平均，必須先用原作者 2025 重新加權的省瓦數；2025 與 2026 採低偏航角權重。等效功率 = 2025 基準 − 該次加權省瓦，僅為比較座標。</p><p>2025 基準車把手降低 10 mm；同車 Scott 兩年仍差約 0.6–0.7 W。校正不消除姿勢、裝備與測試日差異，也不是多次研究的統計合併。</p></article><article><h3>兩間風洞，兩種問題</h3><p>Cyclingnews：Silverstone SSEH、40 km/h，純車或真人騎乘、−15° 至 +15°。TOUR：GST、45 km/h、活動腿部模型，不含上半身，採另一套偏航角權重。</p><p>TOUR 單獨成圖；速度換算也不能消除騎士模型、輪胎、配置與權重差異。不同研究可互相參考，不能用瓦數直接排總榜。</p></article><article><h3>重量不默默「標準化」</h3><p>2024 重量含踏板及水壺架，不統一扣 275 g。2025 原文未逐車完整交代秤重附件，保留不確定性。來自另一篇評測的重量會標明，不冒充風洞當日秤重。</p><p>Reacto 台灣 7.50 kg 僅是使用者指定情境，以空心點額外顯示；不取代受測車 7.80 kg，也不代表台灣配置已測過同樣風阻。</p></article></div><div id="source-list"></div><h3>還有哪些資料沒被放上圖？</h3><div id="coverage"></div><p class="footnote">W 表示該速度下的空氣阻力功率，並非含滾阻、傳動損失與坡度的總踩踏功率。小數位依來源保留，不代表具有 0.01 W 的量測準確度。省瓦表與原始瓦數分別取自原文，可能因四捨五入差 0.01 W。</p></section></main><footer><strong>Aero × Weight</strong><span>資料透明，選擇留給你。</span><a href="data.json">完整 JSON ↗</a><a href="https://github.com/evantilu/bike-performance-comparison">維護此資料庫 ↗</a></footer></body></html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="公路車風洞測試與整車重量比較。提供測試配置、原始數據、校正數據及來源。">
+<title>公路車空力與重量比較</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="#">單車性能比較</a>
+<nav><a href="#explore">比較圖</a><a href="#data-table">數據表</a><a href="#sources">方法與來源</a><a href="https://github.com/evantilu/bike-performance-comparison">GitHub ↗</a></nav>
+</header>
+<main>
+<div class="page-heading">
+<h1>公路車空力與重量比較</h1>
+<p>比較不同測試中的風阻功率與整車重量。測試條件與配置詳見各筆紀錄。</p>
+<p class="metadata">資料範圍：2024–2026 · Cyclingnews、TOUR　｜　最近核對：2026-11-30</p>
+</div>
+<section id="explore" class="explorer">
+<div class="section-title"><h2>比較圖</h2><div id="count" class="count"></div></div>
+<div class="controls">
+<label>資料組<select id="dataset"><option value="aligned">Cyclingnews · 跨年基準校正</option><option value="cn24">Cyclingnews 2024 · 原始測試</option><option value="cn25">Cyclingnews 2025 · 原始測試</option><option value="cn26">Cyclingnews 2026 · 各次測試</option><option value="tour26">TOUR 2026 · 同批測試</option></select></label>
+<label>測試配置<select id="metric"><option value="rider">含騎士 / TOUR 腿部模型</option><option value="bike">純車 · 原配輪組</option><option value="wheels">純車 · 統一 ENVE 輪組</option></select></label>
+<label>搜尋<input id="search" type="search" placeholder="車款或配置"></label>
+<button id="download" class="outline">匯出 CSV</button>
+</div>
+<div class="options"><label><input id="labels" type="checkbox" checked> 顯示車款名稱</label><label><input id="errors" type="checkbox"> 顯示測試重複性範圍</label><label><input id="tw" type="checkbox"> 顯示 Reacto 台灣 7.50 kg 參考情境</label></div>
+<p id="cohort-note" class="notice"></p><div id="legend" class="legend"></div>
+<div class="plot-layout"><div id="charts"></div><aside id="detail" aria-live="polite"></aside></div>
+<p class="chart-help">左下方表示重量及風阻較低。滑過、點選或以鍵盤選取資料點可查看詳情。手機圖表可左右滑動。誤差線為測試重複性範圍，非統計信賴區間。</p>
+<div id="data-table" class="table-head"><h3>數據表</h3><span>點選欄名排序 · 可橫向捲動</span></div>
+<div class="table-wrap"><table><thead><tr><th><button data-sort="model">受測車款 ↕</button></th><th><button data-sort="weight">重量 kg ↕</button></th><th><button data-sort="raw">原始風阻 W ↕</button></th><th><button data-sort="saving">加權省瓦 W ↕</button></th><th><button data-sort="aligned">校正等效 W ↕</button></th><th>配置與重量來源</th><th>原始來源</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="empty" class="notice" hidden>此配置尚無已核實數據。</div>
+</section>
+<section id="sources">
+<h2>方法與來源</h2>
+<details class="method-details"><summary>比較方法與資料限制</summary>
+<div class="method-grid">
+<article><h3>跨年基準校正</h3><p>Cyclingnews 各次測試以 Émonda ALR 為基準車。跨年比較使用加權後的省瓦數：校正等效功率 = 2025 基準功率 − 該次測試加權省瓦。</p><p>2024 原始結果為七個偏航角等權平均；跨年圖採原作者於 2025 重新加權的數據。2025 基準車把高降低 10 mm，Scott 同車重測差約 0.6–0.7 W。校正後仍存在姿勢、配置及測試日差異。</p></article>
+<article><h3>不同測試方法</h3><p>Cyclingnews：Silverstone SSEH，40 km/h，純車或真人騎乘，偏航角 −15° 至 +15°。</p><p>TOUR：GST，45 km/h，活動腿部模型、不含上半身，採不同的偏航角權重。兩者分組呈現，瓦數不直接比較。</p></article>
+<article><h3>重量與配置</h3><p>重量保留來源的秤重條件。2024 Cyclingnews 重量含踏板及水壺架；2025 部分紀錄未說明附件。另篇評測重量及不同配置均逐筆標註。</p><p>Reacto 台灣 7.50 kg 為參考情境，以空心點顯示；受測車重量為 7.80 kg。參考情境未經同配置風洞測試。</p></article>
+</div>
+<p class="footnote">功率 W 僅指空氣阻力，不含滾阻、傳動損失及坡度。小數位依來源保留，不代表 0.01 W 的量測準確度。原始功率與省瓦數因分別取整，可能有 0.01 W 差異。</p>
+</details>
+<details class="method-details"><summary>原始來源</summary><div id="source-list"></div></details>
+<details class="method-details"><summary>未納入圖表的資料</summary><div id="coverage"></div></details>
+</section>
+</main>
+<footer><a href="data.json">下載完整資料（JSON）</a><a href="https://github.com/evantilu/bike-performance-comparison">原始碼與維護說明 ↗</a></footer>
+</body>
+</html>

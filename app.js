@@ -24,29 +24,29 @@ function source(id){return data.sources.find(s=>s.id===id);}
 function select(d,shouldLock=false){if(shouldLock)lock=!lock||selected!==d.id;selected=d.id;detail(d);document.querySelectorAll('[data-point]').forEach(p=>p.querySelector('.halo')?.setAttribute('opacity',p.dataset.point===selected?'1':'0'));document.querySelectorAll('#rows tr').forEach(tr=>tr.classList.toggle('selected',tr.dataset.id===selected));}
 function detail(d){
  const m=metric(),raw=d.raw[m],saving=d.saving[m],aligned=alignedPower(d,m,data.baseline2025),src=source(d.source);
- $('detail').innerHTML=`<span class="eyebrow">${esc(d.cohort==='tour26'?'TOUR / 45 KM/H':`CYCLINGNEWS / ${d.year} / 40 KM/H`)}</span><h3>${esc(d.model)}</h3><p>${esc(d.spec)}</p><div class="detail-values"><div><small>整車重量</small><strong>${fmt(d.weight)}</strong> <span>kg</span></div><div><small>${mode()==='aligned'?'校正等效':'原始風阻'}</small><strong>${fmt(mode()==='aligned'?aligned:raw)}</strong> <span>W</span></div><div><small>原始風阻</small><strong>${fmt(raw)}</strong> <span>W</span></div><div><small>加權省瓦</small><strong>${fmt(saving)}</strong> <span>W</span></div></div><p><b>${esc(d.weightKind)}</b><br>${esc(d.weightNote)}</p><p>${esc(d.rawProvenance)}</p>${d.note?`<p><b>核對註記</b><br>${esc(d.note)}</p>`:''}${mode()==='aligned'&&aligned!==null?`<p>等效值 = ${fmt(data.baseline2025[m])} − ${fmt(saving)} W。基準只固定比較座標；不是這輛車當日實測絕對瓦數。</p>`:''}<p>本配置重複性：${Number.isFinite(d.error[m])?'±'+fmt(d.error[m])+' W':'未錄入；不沿用別次測試'}。跨日差值的整體不確定性可能更大。</p><div class="mini"><a href="${esc(src.url)}" target="_blank" rel="noopener">風洞原文 ↗</a>　<a href="${esc(d.weightSource)}" target="_blank" rel="noopener">重量來源 ↗</a>${d.savingSource[m]?`　<a href="${esc(source(d.savingSource[m]).url)}" target="_blank" rel="noopener">省瓦來源 ↗</a>`:''}</div>`;
+ $('detail').innerHTML=`<span class="eyebrow">${esc(d.cohort==='tour26'?'TOUR / 45 KM/H':`CYCLINGNEWS / ${d.year} / 40 KM/H`)}</span><h3>${esc(d.model)}</h3><p>${esc(d.spec)}</p><div class="detail-values"><div><small>整車重量</small><strong>${fmt(d.weight)}</strong> <span>kg</span></div><div><small>${mode()==='aligned'?'校正等效':'原始風阻'}</small><strong>${fmt(mode()==='aligned'?aligned:raw)}</strong> <span>W</span></div><div><small>原始風阻</small><strong>${fmt(raw)}</strong> <span>W</span></div><div><small>加權省瓦</small><strong>${fmt(saving)}</strong> <span>W</span></div></div><p><b>${esc(d.weightKind)}</b><br>${esc(d.weightNote)}</p><p>${esc(d.rawProvenance)}</p>${d.note?`<p><b>資料註記</b><br>${esc(d.note)}</p>`:''}${mode()==='aligned'&&aligned!==null?`<p>等效值 = ${fmt(data.baseline2025[m])} − ${fmt(saving)} W。此為基準校正等效值，非當日實測功率。</p>`:''}<p>本配置重複性：${Number.isFinite(d.error[m])?'±'+fmt(d.error[m])+' W':'未提供'}。跨日差值的整體不確定性可能更大。</p><div class="mini"><a href="${esc(src.url)}" target="_blank" rel="noopener">風洞原文 ↗</a>　<a href="${esc(d.weightSource)}" target="_blank" rel="noopener">重量來源 ↗</a>${d.savingSource[m]?`　<a href="${esc(source(d.savingSource[m]).url)}" target="_blank" rel="noopener">省瓦來源 ↗</a>`:''}</div>`;
 }
 function render(){
  const ds=records(), m=metric(), currentMode=mode();
- const notes={aligned:'有條件跨年比較 · 以 2025 基準表示等效功率。2024 採原作者重新加權資料；2026 採各次測試相對基準省瓦。不同顏色為不同批次，校正仍有姿勢與測試日限制。重量保留原始口徑，並不統一。',cn24:'2024 原始測試 · 七偏航角等權平均。車重含踏板、水壺架；此圖功率不可直接與 2025 原始瓦數比較。加權省瓦欄則來自 2025 重新處理的合併圖，兩者口徑不同。',cn25:'2025 同批測試 · 40 km/h、偏航角加權。統一輪組只有純車配置，ENVE SES 4.5＋28 mm GP5000 S TR；基準 Émonda 未裝過這組輪子。',cn26:'2026 每次測試日分開。未取得可核對的當日絕對瓦數，原始圖保留空缺；改選「跨年基準校正」可看已核實省瓦的等效座標。表格仍列原文省瓦與重量，不捏造原始風阻。',tour26:'TOUR 同批 · 45 km/h、活動腿部模型（不含上半身）。僅含原裝四車，與 Cyclingnews 無直接瓦數可比性。Factor 採正文 202.3 W，摘要表的 198.2 W 為改裝數值衝突，已另註。'};
+ const notes={aligned:'以 2025 基準功率減各次測試的加權省瓦，表示跨年校正等效值。2024 採原作者重新加權資料；2026 採各次測試相對基準值。顏色區分測試批次。各筆重量的附件與配置條件不同。',cn24:'40 km/h，七個偏航角等權平均。重量含踏板及水壺架。加權省瓦欄採原作者 2025 重新加權結果，與本圖原始功率的計算口徑不同。',cn25:'40 km/h，偏航角加權。統一輪組測試為純車配置，使用 ENVE SES 4.5 與 28 mm GP5000 S TR；基準 Émonda 未接受該輪組測試。',cn26:'各次測試的當日絕對功率尚未核實，僅列出已核實的省瓦及重量。選擇「跨年基準校正」可查看等效功率。',tour26:'45 km/h，活動腿部模型、不含上半身。四車為同批原裝配置測試，與 Cyclingnews 的功率不直接比較。'};
  $('cohort-note').textContent=notes[currentMode];
  const groups=[...new Set(ds.map(d=>d.cohort))];
- $('legend').innerHTML=groups.map(g=>`<span><i style="background:${colors[g]}"></i>${esc(currentMode==='cn24'?'CN 2024 · 原始等權':cohortNames[g])}</span>`).join('')+($('tw').checked?'<span>○ 使用者指定重量情境，非另一筆風洞實測</span>':'');
+ $('legend').innerHTML=groups.map(g=>`<span><i style="background:${colors[g]}"></i>${esc(currentMode==='cn24'?'CN 2024 · 原始等權':cohortNames[g])}</span>`).join('')+($('tw').checked?'<span>○ 參考重量情境（非實測）</span>':'');
  const pts=ds.filter(d=>Number.isFinite(value(d))&&Number.isFinite(d.weight));
- $('count').textContent=`${ds.length} 筆紀錄 / ${pts.length} 個座標`;
+ $('count').textContent=`${ds.length} 筆紀錄 / ${pts.length} 筆圖表資料`;
  $('charts').innerHTML='';
  if(currentMode==='cn26'){
   for(const d of ds) chart([d],`${d.model} · 獨立測試日`);
  }else chart(ds,'');
  $('empty').hidden=ds.some(d=>Number.isFinite(d.raw[m])||Number.isFinite(d.saving[m]));
  renderTable(ds);
- const d=ds.find(d=>d.id===selected)||ds[0];if(d)select(d);else $('detail').innerHTML='<h3>沒有符合的紀錄</h3><p>請清除搜尋或選擇其他資料組。</p>';
+ const d=ds.find(d=>d.id===selected)||ds[0];if(d)select(d);else $('detail').innerHTML='<h3>無符合紀錄</h3><p>請清除搜尋或選擇其他資料組。</p>';
 }
 function chart(ds,title){
  const plotted=ds.filter(d=>Number.isFinite(value(d))&&Number.isFinite(d.weight));
  const panel=document.createElement('div');panel.className='chart-panel';
  if(title){const h=document.createElement('h3');h.textContent=title;panel.append(h);}
- if(!plotted.length){const p=document.createElement('p');p.className='notice';p.textContent='尚無這個配置可核實的原始風阻 × 重量座標。已核實的省瓦請見表格或跨年校正圖。';panel.append(p);$('charts').append(panel);return;}
+ if(!plotted.length){const p=document.createElement('p');p.className='notice';p.textContent='此配置無已核實的原始功率。省瓦數據見表格或跨年校正圖。';panel.append(p);$('charts').append(panel);return;}
  const W=820,H=520,L=64,R=25,T=38,B=59,pw=W-L-R,ph=H-T-B;
  const scenario=$('tw').checked&&plotted.find(d=>d.id==='reacto');
  let xs=plotted.map(d=>d.weight);if(scenario)xs.push(7.5);
@@ -57,7 +57,7 @@ function chart(ds,title){
  let html=`<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(title||'整車重量與空氣阻力散點圖')}" xmlns="http://www.w3.org/2000/svg"><text x="${L}" y="17">${mode()==='aligned'?'校正等效風阻':'原始風阻'} W · ${mode()==='tour26'?'45':'40'} km/h</text>`;
  for(let i=0;i<=5;i++){let x=xmin+(xmax-xmin)*i/5;html+=`<line x1="${X(x)}" x2="${X(x)}" y1="${T}" y2="${H-B}" stroke="#dce2d8" stroke-dasharray="3 5"/><text x="${X(x)}" y="${H-B+23}" text-anchor="middle">${x.toFixed(2)}</text>`;}
  for(let i=0;i<=5;i++){let y=ymin+(ymax-ymin)*i/5;html+=`<line x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}" stroke="#dce2d8" stroke-dasharray="3 5"/><text x="${L-12}" y="${Y(y)+4}" text-anchor="end">${y.toFixed(1)}</text>`;}
- html+=`<path d="M${L} ${T}V${H-B}H${W-R}" fill="none" stroke="#7e9486"/><text x="${W/2}" y="${H-7}" text-anchor="middle">整車重量 kg · 越輕越靠左</text><text x="${L+14}" y="${H-B-15}" style="font-size:12px;fill:#32786d">↙ 輕 / 低風阻</text>`;
+ html+=`<path d="M${L} ${T}V${H-B}H${W-R}" fill="none" stroke="#7e9486"/><text x="${W/2}" y="${H-7}" text-anchor="middle">整車重量 kg</text>`;
  const occupied=[];
  plotted.forEach((d,i)=>{
   const x=X(d.weight),y=Y(value(d)),c=colors[d.cohort],err=errs[i];

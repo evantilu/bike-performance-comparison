@@ -101,7 +101,7 @@
       "year": 2024,
       "weight": 7.75,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -123,7 +123,7 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "2024 含人原始功率為 286.29 W（304.67 − 18.38）。跨年圖採原作者重新加權後的省瓦 16.75 W，2025 基準等效值為 283.95 W（300.70 − 16.75）。18.38 W 為未加權結果，不適用於跨年校正。原文受測名稱為 LOOK 795 Blade RS；RS2 為本工具辨識標籤。"
     },
     {
       "id": "propel3",
@@ -133,7 +133,7 @@
       "year": 2024,
       "weight": 7.5,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -165,7 +165,7 @@
       "year": 2024,
       "weight": 8.16,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "SRAM Force AXS",
       "raw": {
@@ -197,7 +197,7 @@
       "year": 2024,
       "weight": 7.54,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -229,7 +229,7 @@
       "year": 2024,
       "weight": 7.18,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "SRAM Red AXS",
       "raw": {
@@ -261,7 +261,7 @@
       "year": 2024,
       "weight": 7.2,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -293,7 +293,7 @@
       "year": 2024,
       "weight": 7.69,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -325,7 +325,7 @@
       "year": 2024,
       "weight": 7.76,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -357,7 +357,7 @@
       "year": 2024,
       "weight": 8.5,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "SRAM Force AXS",
       "raw": {
@@ -389,7 +389,7 @@
       "year": 2024,
       "weight": 7.87,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -421,7 +421,7 @@
       "year": 2024,
       "weight": 7.23,
       "weightKind": "受測車實秤",
-      "weightNote": "風洞前秤重；含踏板、水壺架。不扣固定 275 g。",
+      "weightNote": "風洞前秤重；含踏板、水壺架。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -453,7 +453,7 @@
       "year": 2025,
       "weight": 7.33,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Dura-Ace Di2；原配輪組；未裝導流翼",
       "raw": {
@@ -488,7 +488,7 @@
       "year": 2025,
       "weight": 7.8,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Ultegra Di2；Reynolds Expert Black Label 60；Vision 一體把",
       "raw": {
@@ -523,7 +523,7 @@
       "year": 2025,
       "weight": 7.85,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -558,7 +558,7 @@
       "year": 2025,
       "weight": 7.44,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Dura-Ace Di2；Scope Artech 6.A；不可騎乘空力原型",
       "raw": {
@@ -593,7 +593,7 @@
       "year": 2025,
       "weight": 7.81,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -628,7 +628,7 @@
       "year": 2025,
       "weight": 7.55,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Ultegra Di2；Newmen 原廠隱藏氣嘴",
       "raw": {
@@ -663,7 +663,7 @@
       "year": 2025,
       "weight": 7.83,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -698,7 +698,7 @@
       "year": 2025,
       "weight": 8.13,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Ultegra Di2",
       "raw": {
@@ -733,7 +733,7 @@
       "year": 2025,
       "weight": 7.8,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -768,7 +768,7 @@
       "year": 2025,
       "weight": 7.68,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "Dura-Ace Di2",
       "raw": {
@@ -838,7 +838,7 @@
       "year": 2025,
       "weight": 7.46,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示，不假定與 2024 一致。",
+      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
       "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
       "spec": "SRAM Red AXS XPLR 1×",
       "raw": {
@@ -882,7 +882,7 @@
         "bike": null,
         "wheels": null
       },
-      "rawProvenance": "未錄入可核對的當日絕對值；不以 2025 基準冒充原始值。",
+      "rawProvenance": "當日絕對功率尚未核實。",
       "saving": {
         "rider": 22.9,
         "bike": 35.42
@@ -897,7 +897,7 @@
       },
       "source": "look3",
       "date": "2026-11-05",
-      "note": "原配輪組與統一輪組數據分開；不能把純車換輪效益當含人效益。"
+      "note": "換輪效益僅適用於純車測試。"
     },
     {
       "id": "melee2",
@@ -916,7 +916,7 @@
         "bike": null,
         "wheels": null
       },
-      "rawProvenance": "未錄入可核對的當日絕對值；不以 2025 基準冒充原始值。",
+      "rawProvenance": "當日絕對功率尚未核實。",
       "saving": {
         "rider": 25.91,
         "bike": 36.56
@@ -931,7 +931,7 @@
       },
       "source": "melee2",
       "date": "2026-09-10",
-      "note": "原配輪組與統一輪組數據分開；不能把純車換輪效益當含人效益。"
+      "note": "換輪效益僅適用於純車測試。"
     },
     {
       "id": "ad9",
@@ -950,7 +950,7 @@
         "bike": null,
         "wheels": null
       },
-      "rawProvenance": "未錄入可核對的當日絕對值；不以 2025 基準冒充原始值。",
+      "rawProvenance": "當日絕對功率尚未核實。",
       "saving": {
         "rider": 20.81,
         "bike": 33.94
@@ -965,7 +965,7 @@
       },
       "source": "ad9",
       "date": "2026-01-13",
-      "note": "原配輪組與統一輪組數據分開；不能把純車換輪效益當含人效益。 原文方法段含人重複性為 ±2.80 W，結果敘述又說約 ±3.5 W；此處保留方法數字，注意兩段不一致。"
+      "note": "換輪效益僅適用於純車測試。 原文方法段含人重複性為 ±2.80 W，結果敘述又說約 ±3.5 W；此處保留方法數字，注意兩段不一致。"
     },
     {
       "id": "tour-stromm",
@@ -1071,26 +1071,26 @@
   "coverage": [
     {
       "model": "Giant Propel Advanced SL 0 Gen4",
-      "status": "保留可核實相對差，不填造精確座標",
-      "detail": "2026 文章：含人比 2025 S5 慢 8.21 W、比前代快 0.47 W；純車比前代快 3.45 W。原文未明示這些比較採哪一個已取整錨點，暫不反推出精確省瓦。6.56 kg 是 M 號廠商宣稱，不是媒體實秤。",
+      "status": "僅有相對差值",
+      "detail": "2026 文章：含人比 2025 S5 慢 8.21 W、比前代快 0.47 W；純車比前代快 3.45 W。原文未明示這些比較採哪一個已取整錨點，未計入精確省瓦。6.56 kg 是 M 號廠商宣稱，不是媒體實秤。",
       "url": "https://www.cyclingnews.com/bikes/road/lighter-stiffer-but-is-it-more-aero-we-wind-tunnel-tested-the-giant-propel/"
     },
     {
       "model": "Merida Reacto One · Cyclingnews 2026",
-      "status": "約略數字不填成精確點",
-      "detail": "原文純車比 Factor 慢約 4 W；含人約比領先者慢 5 W；「省 35 W」位於統一輪組段落。不能重用前版猜測的 22.5 / 35 W 作原配精確結果。7.73 kg 為無踏板、碼錶座、水壺架的原文重量。TOUR 的同款已另組納入。",
+      "status": "僅有概略結果",
+      "detail": "原文純車比 Factor 慢約 4 W；含人約比領先者慢 5 W；「省 35 W」位於統一輪組段落。原配輪組缺精確結果。7.73 kg 為無踏板、碼錶座、水壺架的原文重量。TOUR 的同款已另組納入。",
       "url": "https://www.cyclingnews.com/bikes/road/wind-tunnel-tested-the-uci-illegal-merida-reacto-one-was-designed-to-beat-the-wind-tunnel-tests-it-failed-but-thats-only-half-the-story/"
     },
     {
       "model": "TOUR 2026 更多車款榜單",
-      "status": "獨立榜單保留在原始來源",
-      "detail": "原始榜單還有 Storck Aerfast.5、Simplon Pride2、RCR-F、Foil、Aeroad、S5、Y1Rs 等。部分只公布整數瓦或重量不全，且個別規格與正文矛盾；不拼接其他配置重量來湊散點。",
+      "status": "缺完整重量或配置資料",
+      "detail": "原始榜單還有 Storck Aerfast.5、Simplon Pride2、RCR-F、Foil、Aeroad、S5、Y1Rs 等。部分只公布整數瓦或重量不全，且個別規格與正文矛盾，未納入散點圖。",
       "url": "https://www.tour-magazin.de/rennraeder/aero/das-tour-aerodynamik-ranking-2026-das-sind-die-elf-schnellsten-rennrader-der-welt/"
     },
     {
       "model": "廠商宣稱與未取得原始圖表",
-      "status": "不當作獨立實測",
-      "detail": "LOOK 廠商宣稱 15 W @50 km/h、依 TOUR 方法估算 205 W，以及 X-Lab 比 Aeroad 省 0.4 W，均不能冒充媒體獨立實測。未核實的 CdA、當日絕對功率與統一輪組數值留空。",
+      "status": "廠商宣稱及未核實資料",
+      "detail": "LOOK 廠商宣稱 15 W @50 km/h、依 TOUR 方法估算 205 W，以及 X-Lab 比 Aeroad 省 0.4 W，均為廠商宣稱，未列入獨立測試資料。未核實的 CdA、當日絕對功率與統一輪組數值留空。",
       "url": "https://www.cyclingnews.com/bikes/road/x-lab-ad9-review/"
     }
   ]
