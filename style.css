@@ -1,4 +1,4 @@
-:root{--bg:#f7f8f9;--paper:#fff;--ink:#25342f;--muted:#637069;--line:#dce2de;--green:#347568}
+:root{color-scheme:dark;--bg:#11161c;--paper:#191f27;--ink:#e6edf3;--muted:#adbcc9;--line:#425366;--green:#80d3b6;--field:#111922;--control-border:#677b8c;--surface:#202934;--selected:#293d3a;--focus:#f6c177;--grid:#33414f;--axis:#7f96aa;--cohort-cn24:#8db8ed;--cohort-cn25:#7dd3b0;--cohort-cn26:#f0ab7e;--cohort-tour26:#c4aff0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif}
@@ -9,6 +9,9 @@ header{display:flex;justify-content:space-between;align-items:center;min-height:
 nav{display:flex;gap:24px;font-size:12px}
 nav a{text-decoration:none}
 a:hover,button:hover{color:var(--green)}
+::selection{background:#36566b;color:#fff}
+input::placeholder{color:var(--muted);opacity:1}
+tbody tr.selected td:first-child{box-shadow:inset 3px 0 var(--green)}
 .page-heading{padding:28px 0 22px}
 h1{font-size:26px;line-height:1.4;margin:0 0 8px;font-weight:650}
 .page-heading p{margin:5px 0;color:var(--muted);font-size:13px}
@@ -22,28 +25,28 @@ h3{font-size:15px;line-height:1.5;margin:15px 0 10px}
 .controls{display:grid;grid-template-columns:1.5fr 1.2fr 1fr auto;gap:14px;align-items:end}
 .controls label{min-width:0;font-size:12px;color:var(--muted)}
 input,select,button{font:inherit}
-select,input[type=search]{width:100%;min-width:0;background:#fff;border:1px solid #cbd4ce;color:var(--ink);padding:10px;border-radius:4px;margin-top:5px;font-size:12px}
+select,input[type=search]{width:100%;min-width:0;background:var(--field);border:1px solid var(--control-border);color:var(--ink);padding:10px;border-radius:4px;margin-top:5px;font-size:12px}
 button{cursor:pointer;color:inherit}
-button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,.point:focus-visible,summary:focus-visible{outline:3px solid #a56a3d;outline-offset:3px}
-.outline{background:none;border:1px solid #a8b5ac;border-radius:4px;padding:10px 14px;font-size:12px;height:41px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,.point:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.outline{background:none;border:1px solid var(--control-border);border-radius:4px;padding:10px 14px;font-size:12px;height:41px}
 .options{display:flex;flex-wrap:wrap;gap:20px;margin-top:16px;font-size:12px;color:var(--muted)}
 input[type=checkbox]{accent-color:var(--green);vertical-align:middle}
-.notice{border-left:2px solid #92aa9e;background:#f1f5f2;padding:10px 12px;font-size:12px;line-height:1.8;margin:16px 0}
+.notice{border-left:2px solid var(--green);background:var(--surface);padding:10px 12px;font-size:12px;line-height:1.8;margin:16px 0}
 .legend{display:flex;gap:20px;flex-wrap:wrap;font-size:11px;margin:16px 0}
 .legend i{width:9px;height:9px;display:inline-block;border-radius:100%;margin-right:6px}
 .plot-layout{display:grid;grid-template-columns:minmax(0,1fr) 275px;gap:24px}
 #charts{min-width:0}
 .chart-panel h3{font-size:13px;margin:8px 0}
 svg{width:100%;height:auto;display:block;overflow:visible}
-svg text{fill:var(--muted);font-family:inherit;font-size:11px}
+svg text{fill:var(--muted);font-family:inherit;font-size:12px}
 .point{cursor:pointer}
 .point:hover circle,.point:focus circle{stroke:var(--ink);stroke-width:2}
-aside{background:#f3f5f3;border:1px solid #e3e8e3;border-radius:6px;padding:18px;align-self:start;position:sticky;top:18px;min-height:340px}
+aside{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;align-self:start;position:sticky;top:18px;min-height:340px}
 aside h3{font-size:18px;line-height:1.4;margin:12px 0 10px}
 aside p{font-size:12px;color:var(--muted)}
-.eyebrow{font-size:10px;color:var(--muted)}
+.eyebrow{font-size:11px;color:var(--muted)}
 .detail-values{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:16px 0;font-variant-numeric:tabular-nums}
-.detail-values small{display:block;font-size:10px;color:var(--muted)}
+.detail-values small{display:block;font-size:11px;color:var(--muted)}
 .detail-values strong{font-size:24px;font-weight:550}
 .detail-values span{font-size:11px}
 .mini{font-size:11px}
@@ -53,15 +56,15 @@ aside p{font-size:12px;color:var(--muted)}
 .table-wrap{overflow:auto;max-height:550px}
 table{width:100%;border-collapse:collapse;font-size:11px;text-align:left;font-variant-numeric:tabular-nums}
 thead{position:sticky;top:0;background:var(--paper);z-index:1}
-th{color:var(--muted);font-weight:600;white-space:nowrap;padding:10px 9px;border-bottom:1px solid #a6b3aa}
+th{color:var(--muted);font-weight:600;white-space:nowrap;padding:10px 9px;border-bottom:1px solid var(--control-border)}
 th button{background:none;border:0;padding:0;font-size:inherit}
-td{padding:12px 9px;border-bottom:1px solid #e6eae7;vertical-align:top}
+td{padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:top}
 td:first-child{min-width:190px}
 td:nth-child(6){min-width:220px;max-width:300px}
 td:nth-child(n+2):nth-child(-n+5){text-align:right;white-space:nowrap}
 tbody tr{cursor:pointer}
-tbody tr:hover,tbody tr.selected{background:#eff5f0}
-.row-sub{display:block;font-size:10px;color:var(--muted);margin-top:2px}
+tbody tr:hover,tbody tr.selected{background:var(--selected)}
+.row-sub{display:block;font-size:11px;color:var(--muted);margin-top:2px}
 #sources>h2{margin-bottom:16px}
 .method-details{border-top:1px solid var(--line);padding:12px 0}
 .method-details:last-child{border-bottom:1px solid var(--line)}
@@ -73,7 +76,7 @@ summary{font-size:13px;font-weight:600;cursor:pointer}
 .source h3{font-size:13px;margin:0}
 .source p{font-size:12px;color:var(--muted);margin:0}
 .source a{font-size:11px}
-.source small{display:block;font-size:10px;color:var(--muted);margin-top:5px}
+.source small{display:block;font-size:11px;color:var(--muted);margin-top:5px}
 #source-list{margin-top:8px}
 #coverage p{font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:12px}
 #coverage p:last-child{border-bottom:0}

@@ -2,7 +2,7 @@ import { alignedPower, visibleValue, csvText } from './model.js';
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => Number.isFinite(n) ? n.toFixed(2) : '—';
-const colors={cn24:'#708d9c',cn25:'#347d70',cn26:'#bc6840',tour26:'#776894'};
+const colors={cn24:'var(--cohort-cn24)',cn25:'var(--cohort-cn25)',cn26:'var(--cohort-cn26)',tour26:'var(--cohort-tour26)'};
 const cohortNames={cn24:'CN 2024 · 重新加權',cn25:'CN 2025',cn26:'CN 2026 · 各測試日',tour26:'TOUR 2026 · 同批'};
 let data, selected='reacto', sort='aligned', direction=1;
 let lock=false;
@@ -55,17 +55,17 @@ function chart(ds,title){
  let ymin=Math.min(...ys.map((y,i)=>y-errs[i])),ymax=Math.max(...ys.map((y,i)=>y+errs[i]));const pad=Math.max((ymax-ymin)*.18,1.5);ymin-=pad;ymax+=pad;
  const X=x=>L+(x-xmin)/(xmax-xmin)*pw,Y=y=>T+(ymax-y)/(ymax-ymin)*ph;
  let html=`<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(title||'整車重量與空氣阻力散點圖')}" xmlns="http://www.w3.org/2000/svg"><text x="${L}" y="17">${mode()==='aligned'?'校正等效風阻':'原始風阻'} W · ${mode()==='tour26'?'45':'40'} km/h</text>`;
- for(let i=0;i<=5;i++){let x=xmin+(xmax-xmin)*i/5;html+=`<line x1="${X(x)}" x2="${X(x)}" y1="${T}" y2="${H-B}" stroke="#dce2d8" stroke-dasharray="3 5"/><text x="${X(x)}" y="${H-B+23}" text-anchor="middle">${x.toFixed(2)}</text>`;}
- for(let i=0;i<=5;i++){let y=ymin+(ymax-ymin)*i/5;html+=`<line x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}" stroke="#dce2d8" stroke-dasharray="3 5"/><text x="${L-12}" y="${Y(y)+4}" text-anchor="end">${y.toFixed(1)}</text>`;}
- html+=`<path d="M${L} ${T}V${H-B}H${W-R}" fill="none" stroke="#7e9486"/><text x="${W/2}" y="${H-7}" text-anchor="middle">整車重量 kg</text>`;
+ for(let i=0;i<=5;i++){let x=xmin+(xmax-xmin)*i/5;html+=`<line x1="${X(x)}" x2="${X(x)}" y1="${T}" y2="${H-B}" stroke="var(--grid)" stroke-dasharray="3 5"/><text x="${X(x)}" y="${H-B+23}" text-anchor="middle">${x.toFixed(2)}</text>`;}
+ for(let i=0;i<=5;i++){let y=ymin+(ymax-ymin)*i/5;html+=`<line x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--grid)" stroke-dasharray="3 5"/><text x="${L-12}" y="${Y(y)+4}" text-anchor="end">${y.toFixed(1)}</text>`;}
+ html+=`<path d="M${L} ${T}V${H-B}H${W-R}" fill="none" stroke="var(--axis)"/><text x="${W/2}" y="${H-7}" text-anchor="middle">整車重量 kg</text>`;
  const occupied=[];
  plotted.forEach((d,i)=>{
   const x=X(d.weight),y=Y(value(d)),c=colors[d.cohort],err=errs[i];
-  if(err)html+=`<path d="M${x} ${Y(value(d)-err)}V${Y(value(d)+err)}m-4 0h8M${x-4} ${Y(value(d)-err)}h8" stroke="${c}" fill="none" opacity=".55"/>`;
-  html+=`<g class="point" data-point="${esc(d.id)}" tabindex="0" role="button" aria-label="${esc(d.model)}，${fmt(d.weight)} kg，${fmt(value(d))} W"><title>${esc(d.model)} | ${esc(d.spec)} | ${fmt(d.weight)} kg | ${fmt(value(d))} W | ${esc(d.weightNote)}</title><circle class="halo" cx="${x}" cy="${y}" r="11" fill="none" stroke="${c}" opacity="${d.id===selected?1:0}"/><circle cx="${x}" cy="${y}" r="6" fill="${c}" stroke="#fffef9" stroke-width="1.5"/></g>`;
-  if($('labels').checked){const tw=d.short.length*6.3;let candidates=[[10,-11],[10,19],[-tw-10,-11],[-tw-10,20],[10,-27],[-tw-10,-27],[10,34]];const pos=candidates.find(([dx,dy])=>x+dx>=L&&x+dx+tw<W-R&&y+dy>T&&y+dy<H-B-5&&!occupied.some(o=>x+dx<o.x+o.w+3&&x+dx+tw>o.x-3&&y+dy-11<o.y+3&&y+dy>o.y-11));if(pos){const[dx,dy]=pos;occupied.push({x:x+dx,y:y+dy,w:tw});html+=`<text x="${x+dx}" y="${y+dy}" pointer-events="none" style="font-size:11px;fill:${c}">${esc(d.short)}</text>`;}}
+  if(err)html+=`<path d="M${x} ${Y(value(d)-err)}V${Y(value(d)+err)}m-4 0h8M${x-4} ${Y(value(d)-err)}h8" stroke="${c}" fill="none" opacity=".8"/>`;
+  html+=`<g class="point" data-point="${esc(d.id)}" tabindex="0" role="button" aria-label="${esc(d.model)}，${fmt(d.weight)} kg，${fmt(value(d))} W"><title>${esc(d.model)} | ${esc(d.spec)} | ${fmt(d.weight)} kg | ${fmt(value(d))} W | ${esc(d.weightNote)}</title><circle class="halo" cx="${x}" cy="${y}" r="11" fill="none" stroke="${c}" opacity="${d.id===selected?1:0}"/><circle cx="${x}" cy="${y}" r="6" fill="${c}" stroke="var(--paper)" stroke-width="1.5"/></g>`;
+  if($('labels').checked){const tw=d.short.length*6.8;let candidates=[[10,-11],[10,19],[-tw-10,-11],[-tw-10,20],[10,-27],[-tw-10,-27],[10,34]];const pos=candidates.find(([dx,dy])=>x+dx>=L&&x+dx+tw<W-R&&y+dy>T&&y+dy<H-B-5&&!occupied.some(o=>x+dx<o.x+o.w+3&&x+dx+tw>o.x-3&&y+dy-11<o.y+3&&y+dy>o.y-11));if(pos){const[dx,dy]=pos;occupied.push({x:x+dx,y:y+dy,w:tw});html+=`<text x="${x+dx}" y="${y+dy}" pointer-events="none" style="font-size:12px;fill:${c}">${esc(d.short)}</text>`;}}
  });
- if(scenario)html+=`<g><title>Reacto 台灣 7.50 kg 情境；沿用另一配置風阻，不是實測點</title><path d="M${X(7.5)} ${Y(value(scenario))}H${X(scenario.weight)}" stroke="${colors.cn25}" stroke-dasharray="3 3"/><circle cx="${X(7.5)}" cy="${Y(value(scenario))}" r="7" fill="#fffef9" stroke="${colors.cn25}" stroke-width="2"/><text x="${X(7.5)+10}" y="${Y(value(scenario))+26}" style="fill:${colors.cn25}">Reacto 7.50 kg 情境</text></g>`;
+ if(scenario)html+=`<g><title>Reacto 台灣 7.50 kg 情境；沿用另一配置風阻，不是實測點</title><path d="M${X(7.5)} ${Y(value(scenario))}H${X(scenario.weight)}" stroke="${colors.cn25}" stroke-dasharray="3 3"/><circle cx="${X(7.5)}" cy="${Y(value(scenario))}" r="7" fill="var(--paper)" stroke="${colors.cn25}" stroke-width="2"/><text x="${X(7.5)+10}" y="${Y(value(scenario))+26}" style="fill:${colors.cn25}">Reacto 7.50 kg 情境</text></g>`;
  panel.innerHTML+=html+'</svg>';$('charts').append(panel);
  panel.querySelectorAll('[data-point]').forEach(p=>{const d=plotted.find(d=>d.id===p.dataset.point);p.addEventListener('pointerenter',()=>{if(!lock)select(d);});p.addEventListener('focus',()=>select(d));p.addEventListener('click',()=>select(d,true));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(d,true);}});});
 }
