@@ -21,7 +21,7 @@ test('incompatible cohorts and missing observations never become calibrated or z
 test('records have unique ids, source provenance and plausible units',()=>{
  assert.equal(new Set(data.records.map(d=>d.id)).size,data.records.length);
  const sources=new Set(data.sources.map(s=>s.id));
- for(const d of data.records){assert.ok(sources.has(d.source));assert.match(d.weightSource,/^https:\/\//);assert.ok(d.weight>5&&d.weight<12);for(const id of Object.values(d.savingSource))assert.ok(sources.has(id));for(const m of ['rider','bike','wheels']){assert.ok(d.raw[m]===null||d.raw[m]>0);if(d.error[m]!=null)assert.ok(d.error[m]>0);}}
+ for(const d of data.records){assert.ok(sources.has(d.source));assert.match(d.weightSource,/^https:\/\//);assert.ok(d.weight===null||(d.weight>5&&d.weight<12));for(const id of Object.values(d.savingSource))assert.ok(sources.has(id));for(const m of ['rider','bike','wheels']){assert.ok(d.raw[m]===null||d.raw[m]>0);if(d.error[m]!=null)assert.ok(d.error[m]>0);}}
  assert.equal(data.records.find(d=>d.id==='reacto').weight,7.8);
  assert.equal(data.records.find(d=>d.id==='tour-factor').raw.rider,202.3);
 });
@@ -50,4 +50,13 @@ test('invalid or reversed range has no selected points',async()=>{
   const range=readRange(values);assert.equal(range.valid,false);assert.equal(inRange(7.5,285,range),false);
   assert.equal(clippedRange(range,{xmin:6,xmax:9,ymin:270,ymax:290}),null);
  }
+});
+
+test('weight normalization preserves raw weight, deducts only listed accessories, and keeps unknowns',async()=>{
+ const {plottedWeight,accessoryGrams}=await import('./model.js');
+ const s5=data.records.find(d=>d.id==='s54');assert.equal(plottedWeight(s5,'raw'),8.5);assert.equal(accessoryGrams(s5),280);assert.equal(plottedWeight(s5),8.22);
+ const ad9=data.records.find(d=>d.id==='ad9');assert.equal(accessoryGrams(ad9),300);assert.equal(plottedWeight(ad9),7.49);
+ const unknown=data.records.find(d=>d.id==='reacto');assert.equal(plottedWeight(unknown),unknown.weight);
+ const missing=data.records.find(d=>d.id==='melee1');assert.equal(plottedWeight(missing),null);
+ for(const r of data.records){if(r.cohort.startsWith('tour'))assert.equal(alignedPower(r,'rider',data.baseline2025),null);if(r.weight!==null)assert.ok(plottedWeight(r)>5);}
 });

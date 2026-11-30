@@ -1,0 +1,12 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const read=name=>readFileSync(new URL(name,import.meta.url),'utf8');
+const hash=name=>createHash('sha256').update(read(name)).digest('hex').slice(0,12);
+const save=(name,text)=>{if(read(name)!==text)writeFileSync(new URL(name,import.meta.url),text);};
+let app=read('app.js');
+for(const name of ['model.js','selection.js'])app=app.replace(new RegExp(`\\./${name.replace('.','\\.')}(?:\\?v=[a-f0-9]+)?`,'g'),`./${name}?v=${hash(name)}`);
+save('app.js',app);
+let html=read('index.html');
+for(const name of ['app.js','style.css','data.json'])html=html.replace(new RegExp(`${name.replace('.','\\.')}(?:\\?v=[a-f0-9]+)?`,'g'),`${name}?v=${hash(name)}`);
+save('index.html',html);
+console.log('Updated content hashes for scripts, styles and the data download.');

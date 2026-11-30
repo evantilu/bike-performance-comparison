@@ -1,1 +1,9 @@
-{"name":"bike-performance-comparison","private":true,"type":"module","scripts":{"test":"node --test test.mjs"}}
+{
+  "name": "bike-performance-comparison",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "version-assets": "node version-assets.mjs"
+  }
+}

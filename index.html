@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="公路車風洞測試與整車重量比較。提供測試配置、原始數據、校正數據及來源。">
 <title>公路車空力與重量比較</title>
-<link rel="stylesheet" href="style.css?v=28320bbb25de">
-<script type="module" src="app.js?v=5d1ec5b95ccd"></script>
+<link rel="stylesheet" href="style.css?v=4effe6ba3e40">
+<script type="module" src="app.js?v=6686a989a2e5"></script>
 </head>
 <body>
 <header>
@@ -17,13 +17,15 @@
 <div class="page-heading">
 <h1>公路車空力與重量比較</h1>
 <p>比較不同測試中的風阻功率與整車重量。測試條件與配置詳見各筆紀錄。</p>
-<p class="metadata">資料範圍：2024–2026 · Cyclingnews、TOUR　｜　最近核對：2026-11-30</p>
+<p id="coverage-count" class="metadata"></p>
+<p class="metadata">資料範圍：2022–2026 · Cyclingnews、TOUR　｜　最近核對：2026-11-30</p>
 </div>
 <section id="explore" class="explorer">
 <div class="section-title"><h2>比較圖</h2><div id="count" class="count"></div></div>
 <div class="controls">
-<label>資料組<select id="dataset"><option value="aligned">Cyclingnews · 跨年基準校正</option><option value="cn24">Cyclingnews 2024 · 原始測試</option><option value="cn25">Cyclingnews 2025 · 原始測試</option><option value="cn26">Cyclingnews 2026 · 各次測試</option><option value="tour26">TOUR 2026 · 同批測試</option></select></label>
+<label>資料組<select id="dataset"><option value="aligned">Cyclingnews · 跨年基準校正</option><option value="cn24">Cyclingnews 2024 · 原始測試</option><option value="cn25">Cyclingnews 2025 · 原始測試</option><option value="cn26">Cyclingnews 2026 · 各次測試</option><option value="tour25">TOUR 2025 · 十三車比較</option><option value="tourArchive">TOUR · 歷年個別測試</option><option value="tour26">TOUR 2026 · 同批測試</option></select></label>
 <label>測試配置<select id="metric"><option value="rider">含騎士 / TOUR 腿部模型</option><option value="bike">純車 · 原配輪組</option><option value="wheels">純車 · 統一 ENVE 輪組</option></select></label>
+<label>重量顯示<select id="weight-mode"><option value="normalized">標準化估計（扣除配件）</option><option value="raw">原始重量（扣除前）</option></select></label>
 <label>搜尋<input id="search" type="search" placeholder="車款或配置"></label>
 <button id="download" class="outline">匯出 CSV</button>
 </div>
@@ -36,13 +38,14 @@
 <label class="brush-option"><input id="brush-toggle" type="checkbox"> 拖曳框選</label>
 <button id="clear-range" class="outline" type="button">清除範圍</button>
 </div>
-<p id="range-status" class="range-status" aria-live="polite">可只設定其中一軸；空白表示不限。切換資料組或測試配置會清除範圍。</p>
+<p id="range-status" class="range-status" aria-live="polite">可只設定其中一軸；空白表示不限。切換資料組、配置或重量模式會清除範圍。</p>
 </fieldset>
+<p id="weight-note" class="notice"></p>
 <p id="cohort-note" class="notice"></p><div id="legend" class="legend"></div>
 <div class="plot-layout"><div id="charts"></div><aside id="detail" aria-live="polite"></aside></div>
 <p class="chart-help">左下方表示重量及風阻較低。滑過、點選或以鍵盤選取資料點可查看詳情。手機圖表可左右滑動。誤差線為測試重複性範圍，非統計信賴區間。</p>
 <div id="data-table" class="table-head"><h3>數據表</h3><span>點選欄名排序 · 可橫向捲動</span></div>
-<div class="table-wrap"><table><thead><tr><th><button data-sort="model">受測車款 ↕</button></th><th><button data-sort="weight">重量 kg ↕</button></th><th><button data-sort="raw">原始風阻 W ↕</button></th><th><button data-sort="saving">加權省瓦 W ↕</button></th><th><button data-sort="aligned">校正等效 W ↕</button></th><th>配置與重量來源</th><th>原始來源</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th><button data-sort="model">受測車款 ↕</button></th><th><button data-sort="weight">圖示重量 kg ↕</button></th><th>原始重量 kg</th><th><button data-sort="raw">原始風阻 W ↕</button></th><th><button data-sort="saving">加權省瓦 W ↕</button></th><th><button data-sort="aligned">校正等效 W ↕</button></th><th>配置與重量來源</th><th>原始來源</th></tr></thead><tbody id="rows"></tbody></table></div>
 <div id="empty" class="notice" hidden>此配置尚無已核實數據。</div>
 </section>
 <section id="sources">
@@ -51,14 +54,14 @@
 <div class="method-grid">
 <article><h3>跨年基準校正</h3><p>Cyclingnews 各次測試以 Émonda ALR 為基準車。跨年比較使用加權後的省瓦數：校正等效功率 = 2025 基準功率 − 該次測試加權省瓦。</p><p>2024 原始結果為七個偏航角等權平均；跨年圖採原作者於 2025 重新加權的數據。2025 基準車把高降低 10 mm，Scott 同車重測差約 0.6–0.7 W。校正後仍存在姿勢、配置及測試日差異。</p></article>
 <article><h3>不同測試方法</h3><p>Cyclingnews：Silverstone SSEH，40 km/h，純車或真人騎乘，偏航角 −15° 至 +15°。</p><p>TOUR：GST，45 km/h，活動腿部模型、不含上半身，採不同的偏航角權重。兩者分組呈現，瓦數不直接比較。</p></article>
-<article><h3>重量與配置</h3><p>重量保留來源的秤重條件。2024 Cyclingnews 重量含踏板及水壺架；2025 部分紀錄未說明附件。另篇評測重量及不同配置均逐筆標註。</p><p>Reacto 台灣 7.50 kg 為參考情境，以空心點顯示；受測車重量為 7.80 kg。參考情境未經同配置風洞測試。</p></article>
+<article><h3>重量與配置</h3><p>預設以原始重量扣除已知包含的配件：未知型號踏板一對估 230 g、未知輕量碳架兩個估 30 g；已知 Vico Carbon 依型號規格估兩個 50 g、兩個空水壺估 100 g、碼錶座估 40 g。同型號參考規格不等於原件實秤。每筆列出實際採用項目；是否包含不明時維持原重。可切換回扣除前的原始重量。估計未統一套件、輪組、車架尺寸與補胎液用量。</p><p>Reacto 台灣 7.50 kg 為參考情境，以空心點顯示；受測車重量為 7.80 kg。參考情境未經同配置風洞測試。</p></article>
 </div>
 <p class="footnote">功率 W 僅指空氣阻力，不含滾阻、傳動損失及坡度。小數位依來源保留，不代表 0.01 W 的量測準確度。原始功率與省瓦數因分別取整，可能有 0.01 W 差異。</p>
 </details>
-<details class="method-details"><summary>原始來源</summary><div id="source-list"></div></details>
+<details class="method-details"><summary>原始文章與連結</summary><div id="source-list"></div></details>
 <details class="method-details"><summary>未納入圖表的資料</summary><div id="coverage"></div></details>
 </section>
 </main>
-<footer><a href="data.json">下載完整資料（JSON）</a><a href="https://github.com/evantilu/bike-performance-comparison">原始碼與維護說明 ↗</a></footer>
+<footer><a href="data.json?v=3f1360ebbfb7">下載完整資料（JSON）</a><a href="https://github.com/evantilu/bike-performance-comparison">原始碼與維護說明 ↗</a></footer>
 </body>
 </html>

@@ -24,16 +24,18 @@
     {
       "id": "combined-rider",
       "title": "2024 + 2025 · 作者含人合併圖",
-      "url": "https://flo.uri.sh/visualisation/24842958/embed",
+      "url": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-2024-and-2025-tests-combined",
       "method": "原文章嵌入的出版者合併圖；取其公開圖表資料，保留重新加權後省瓦。",
-      "kind": "原始出版圖表資料"
+      "kind": "原始出版圖表資料",
+      "dataUrl": "https://flo.uri.sh/visualisation/24842958/embed"
     },
     {
       "id": "combined-bike",
       "title": "2024 + 2025 · 作者純車合併圖",
-      "url": "https://flo.uri.sh/visualisation/24843017/embed",
+      "url": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-2024-and-2025-tests-combined",
       "method": "同上；2024 純車與含人都重新加權，不能沿用 2024 等權省瓦。",
-      "kind": "原始出版圖表資料"
+      "kind": "原始出版圖表資料",
+      "dataUrl": "https://flo.uri.sh/visualisation/24843017/embed"
     },
     {
       "id": "tour26",
@@ -90,6 +92,174 @@
       "url": "https://www.cyclingnews.com/bikes/road/x-lab-ad9-review/",
       "kind": "同媒體評測秤重",
       "method": "56 cm；含踏板、碼錶座、水壺架、30c 胎；與風洞輪胎不同，重量／空力並非完全同一配置。"
+    },
+    {
+      "id": "seka",
+      "title": "Cyclingnews · Seka Spear 風洞測試",
+      "url": "https://www.cyclingnews.com/bikes/this-chinese-brand-claims-theres-no-faster-all-round-road-frameset-on-the-market-heres-what-our-wind-tunnel-results-say/",
+      "kind": "獨立媒體個車原始測試",
+      "method": "40 km/h；當日 Émonda 基準省瓦；純車 ±0.58 W、含人 ±2.80 W。統一輪組值為依原文換輪差值計算。"
+    },
+    {
+      "id": "cinelli",
+      "title": "Cyclingnews · Cinelli Aeroscoop 風洞測試",
+      "url": "https://www.cyclingnews.com/bikes/cinelli-claims-its-new-aeroscoop-is-faster-than-a-tarmac-sl8-but-weve-checked-and-it-isnt-even-close/",
+      "kind": "獨立媒體個車原始測試",
+      "method": "40 km/h；當日 Émonda 基準省瓦；純車 ±0.58 W、含人 ±2.80 W。統一輪組值為依原文換輪差值計算。"
+    },
+    {
+      "id": "melee1",
+      "title": "Cyclingnews · ENVE Melee 第一代 風洞測試",
+      "url": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-can-the-four-year-old-enve-melee-stay-relevant-in-a-hyper-aero-landscape/",
+      "kind": "獨立媒體個車原始測試",
+      "method": "40 km/h；當日 Émonda 基準省瓦；純車 ±0.58 W、含人 ±2.80 W。統一輪組值為依原文換輪差值計算。"
+    },
+    {
+      "id": "felt",
+      "title": "Cyclingnews · Felt Nexar FRD 原型（60 mm 輪組） 風洞測試",
+      "url": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-felt-nexar/",
+      "kind": "獨立媒體個車原始測試",
+      "method": "40 km/h；當日 Émonda 基準省瓦；純車 ±0.58 W、含人 ±2.80 W。統一輪組值為依原文換輪差值計算。"
+    },
+    {
+      "id": "sse5",
+      "title": "Cyclingnews · Cannondale SuperSix EVO LAB71 Gen5 風洞測試",
+      "url": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-how-does-the-new-cannondale-supersix-evo-compare-to-its-superbike-rivals-and-the-old-one/",
+      "kind": "獨立媒體個車原始測試",
+      "method": "40 km/h；當日 Émonda 基準省瓦；純車 ±0.58 W、含人 ±2.80 W。統一輪組值為依原文換輪差值計算。"
+    },
+    {
+      "id": "wilier",
+      "title": "Cyclingnews · Wilier Filante SLR ID2 風洞測試",
+      "url": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-is-the-wilier-filante-slr-id2-really-the-fastest-in-the-worldtour-landscape/",
+      "kind": "獨立媒體個車原始測試",
+      "method": "40 km/h；當日 Émonda 基準省瓦；純車 ±0.58 W、含人 ±2.80 W。統一輪組值為依原文換輪差值計算。"
+    },
+    {
+      "id": "tour25-sse",
+      "title": "TOUR · Cannondale SuperSix EVO LAB71 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/cannondale-supersix-evo-lab71-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-aeroad",
+      "title": "TOUR · Canyon Aeroad CFR AXS 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/canyon-aeroad-cfr-axs-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-cube",
+      "title": "TOUR · Cube Litening Aero C:68 SLX 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/cube-litening-aero-c68-slx-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-ostro",
+      "title": "TOUR · Factor OSTRO VAM 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/factor-ostro-vam-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-propel",
+      "title": "TOUR · Giant Propel Advanced SL 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/giant-propel-advanced-sl-der-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-dogma",
+      "title": "TOUR · Pinarello Dogma F 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/pinarello-dogma-f-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-rose",
+      "title": "TOUR · Rose XLite Unltd Dura-Ace Di2 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/rose-xlite-unltd-dura-ace-di2-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-foil",
+      "title": "TOUR · Scott Foil RC Ultimate 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/scott-foil-rc-ultimate-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-sl8",
+      "title": "TOUR · Specialized S-Works Tarmac SL8 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/specialized-s-works-tarmac-sl-8-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-stevens",
+      "title": "TOUR · Stevens Arcalis 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/stevens-arcalis-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-storck",
+      "title": "TOUR · Storck Aerfast.5 Pro 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/storck-aerfast5-pro-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-madone",
+      "title": "TOUR · Trek Madone SLR9 AXS 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/trek-madone-slr-9-axs-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tour25-rcr",
+      "title": "TOUR · Van Rysel RCR Pro 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/van-rysel-rcr-pro-das-wettkampf-rennrad-im-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。2025 十三車比較專題。"
+    },
+    {
+      "id": "tourArchive-y1",
+      "title": "TOUR · Colnago Y1Rs（原配 Vision SC45） 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/colnago-y1rs-test/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。不同日期個別測試，未做跨日數值校正。"
+    },
+    {
+      "id": "tourArchive-s5",
+      "title": "TOUR · Cervélo S5 2025（Dura-Ace 2×） 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/cervelo-s5-test-neuer-reinrassiger-aero-bolide/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。不同日期個別測試，未做跨日數值校正。"
+    },
+    {
+      "id": "tourArchive-simplon",
+      "title": "TOUR · Simplon Pride II 個車測試",
+      "url": "https://www.tour-magazin.de/rennraeder/aero/das-schnellste-rennrad-der-welt-duell-simplon-gegen-storck/",
+      "kind": "獨立媒體原始測試",
+      "method": "45 km/h；TOUR 活動腿部模型。不同日期個別測試，未做跨日數值校正。"
+    },
+    {
+      "id": "pedal-estimate",
+      "title": "LOOK Keo Blade · 踏板扣重參考規格",
+      "url": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm",
+      "kind": "原廠規格，僅作未知踏板估重參考",
+      "method": "每個 115 g，一對 230 g。並非所有受測車的實際踏板型號。"
+    },
+    {
+      "id": "cage-spec",
+      "title": "Elite Vico Carbon · 指定水壺架參考規格",
+      "url": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon",
+      "kind": "原廠規格",
+      "method": "現行每個 25 g（±10%）；2024 原文指定此型號的車估兩個 50 g。原件未另秤，可能有年代與版本差異。其他未知型號輕量碳架估每個 15 g。"
     }
   ],
   "records": [
@@ -102,7 +272,7 @@
       "weight": 7.75,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-look-blade-795-rs",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 286.29,
@@ -123,7 +293,28 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": "2024 含人原始功率為 286.29 W（304.67 − 18.38）。跨年圖採原作者重新加權後的省瓦 16.75 W，2025 基準等效值為 283.95 W（300.70 − 16.75）。18.38 W 為未加權結果，不適用於跨年校正。原文受測名稱為 LOOK 795 Blade RS；RS2 為本工具辨識標籤。"
+      "note": "2024 含人原始功率為 286.29 W（304.67 − 18.38）。跨年圖採原作者重新加權後的省瓦 16.75 W，2025 基準等效值為 283.95 W（300.70 − 16.75）。18.38 W 為未加權結果，不適用於跨年校正。原文受測名稱為 LOOK 795 Blade RS；RS2 為本工具辨識標籤。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          }
+        ],
+        "note": "依下列項目估計共扣 280 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-look-blade-795-rs"
     },
     {
       "id": "propel3",
@@ -134,7 +325,7 @@
       "weight": 7.5,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-giant-propel-advanced-sl-0",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 283,
@@ -155,7 +346,27 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 30,
+            "kind": "estimate",
+            "reason": "原件重量未知，按輕量碳纖架每個約 15 g、兩個 30 g 估計。"
+          }
+        ],
+        "note": "依下列項目估計共扣 260 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-giant-propel-advanced-sl-0"
     },
     {
       "id": "madone",
@@ -166,7 +377,7 @@
       "weight": 8.16,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-trek-madone-slr-7-gen-8",
       "spec": "SRAM Force AXS",
       "raw": {
         "rider": 280.36,
@@ -187,7 +398,27 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 30,
+            "kind": "estimate",
+            "reason": "原件重量未知，按輕量碳纖架每個約 15 g、兩個 30 g 估計。"
+          }
+        ],
+        "note": "依下列項目估計共扣 260 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-trek-madone-slr-7-gen-8"
     },
     {
       "id": "rcr",
@@ -198,7 +429,7 @@
       "weight": 7.54,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-van-rysel-rcr-pro",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 282.98,
@@ -219,7 +450,28 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          }
+        ],
+        "note": "依下列項目估計共扣 280 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-van-rysel-rcr-pro"
     },
     {
       "id": "sl8",
@@ -230,7 +482,7 @@
       "weight": 7.18,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-specialized-s-works-tarmac-sl8",
       "spec": "SRAM Red AXS",
       "raw": {
         "rider": 280.2,
@@ -251,7 +503,34 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          },
+          {
+            "label": "空水壺兩個",
+            "grams": 100,
+            "kind": "estimate",
+            "reason": "同媒體 2025 S5 個車文章另確認 SL8 秤重含水壺；每個以約 50 g 估計。"
+          }
+        ],
+        "note": "依下列項目估計共扣 380 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-specialized-s-works-tarmac-sl8"
     },
     {
       "id": "dogma",
@@ -262,7 +541,7 @@
       "weight": 7.2,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-pinarello-dogma-f",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 283.43,
@@ -283,7 +562,28 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": "受測固定方式需額外固定板，原文提醒可信度較低。"
+      "note": "受測固定方式需額外固定板，原文提醒可信度較低。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          }
+        ],
+        "note": "依下列項目估計共扣 280 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-pinarello-dogma-f"
     },
     {
       "id": "supersix",
@@ -294,7 +594,7 @@
       "weight": 7.69,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-cannondale-supersix-evo-4",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 283.3,
@@ -315,7 +615,27 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": "原文名稱為 Hi-Mod Team Edition，同文又描述 Lab71 車架；保留受測名稱與矛盾。"
+      "note": "原文名稱為 Hi-Mod Team Edition，同文又描述 Lab71 車架；保留受測名稱與矛盾。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 30,
+            "kind": "estimate",
+            "reason": "原件重量未知，按輕量碳纖架每個約 15 g、兩個 30 g 估計。"
+          }
+        ],
+        "note": "依下列項目估計共扣 260 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-cannondale-supersix-evo-4"
     },
     {
       "id": "aeroad",
@@ -326,7 +646,7 @@
       "weight": 7.76,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-canyon-aeroad-cfr",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 282.13,
@@ -347,7 +667,28 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          }
+        ],
+        "note": "依下列項目估計共扣 280 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-canyon-aeroad-cfr"
     },
     {
       "id": "s54",
@@ -358,7 +699,7 @@
       "weight": 8.5,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-cervelo-s5",
       "spec": "SRAM Force AXS",
       "raw": {
         "rider": 281.29,
@@ -379,7 +720,28 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          }
+        ],
+        "note": "依下列項目估計共扣 280 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-cervelo-s5"
     },
     {
       "id": "foil24",
@@ -390,7 +752,7 @@
       "weight": 7.87,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-scott-foil-rc-pro",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 283.19,
@@ -411,7 +773,28 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": "與 2025 重測同車，但後胎與姿勢有差異。"
+      "note": "與 2025 重測同車，但後胎與姿勢有差異。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          }
+        ],
+        "note": "依下列項目估計共扣 280 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-scott-foil-rc-pro"
     },
     {
       "id": "ostro",
@@ -422,7 +805,7 @@
       "weight": 7.23,
       "weightKind": "受測車實秤",
       "weightNote": "風洞前秤重；含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-factor-ostro-vam",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 280.42,
@@ -443,7 +826,28 @@
         "bike": 0.85
       },
       "source": "cn24",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 50,
+            "kind": "spec-based-estimate",
+            "reason": "原文指定 Elite Vico Carbon；依現行原廠每個 25 g（±10%）估兩個 50 g。受測原件未另秤，舊版規格可能有差。",
+            "reference": "https://www.elite-it.com/en/bottle-cages/carbon/vico-carbon"
+          }
+        ],
+        "note": "依下列項目估計共扣 280 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-11-superbikes-go-head-to-head/#section-factor-ostro-vam"
     },
     {
       "id": "oltre",
@@ -454,7 +858,7 @@
       "weight": 7.33,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-bianchi-oltre-rc",
       "spec": "Dura-Ace Di2；原配輪組；未裝導流翼",
       "raw": {
         "rider": 285.24,
@@ -478,7 +882,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-bianchi-oltre-rc"
     },
     {
       "id": "reacto",
@@ -489,7 +899,7 @@
       "weight": 7.8,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-merida-reacto-9000",
       "spec": "Ultegra Di2；Reynolds Expert Black Label 60；Vision 一體把",
       "raw": {
         "rider": 281.92,
@@ -513,7 +923,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-merida-reacto-9000"
     },
     {
       "id": "foil25",
@@ -524,7 +940,7 @@
       "weight": 7.85,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-scott-foil-rc",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 281.54,
@@ -548,7 +964,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-scott-foil-rc"
     },
     {
       "id": "argon",
@@ -559,7 +981,7 @@
       "weight": 7.44,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-argon-18-nitrogen-pro",
       "spec": "Dura-Ace Di2；Scope Artech 6.A；不可騎乘空力原型",
       "raw": {
         "rider": 280.67,
@@ -583,7 +1005,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": "7.44 kg 為此原型；廠商另報 6.77 kg 為其他配置，不替換。"
+      "note": "7.44 kg 為此原型；廠商另報 6.77 kg 為其他配置，不替換。",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-argon-18-nitrogen-pro"
     },
     {
       "id": "elves",
@@ -594,7 +1022,7 @@
       "weight": 7.81,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-elves-falath-exp",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 280.44,
@@ -618,7 +1046,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-elves-falath-exp"
     },
     {
       "id": "cube",
@@ -629,7 +1063,7 @@
       "weight": 7.55,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-cube-litening-aero-c-68x",
       "spec": "Ultegra Di2；Newmen 原廠隱藏氣嘴",
       "raw": {
         "rider": 280.31,
@@ -653,7 +1087,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-cube-litening-aero-c-68x"
     },
     {
       "id": "rcrf",
@@ -664,7 +1104,7 @@
       "weight": 7.83,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-van-rysel-rcr-f",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 280.13,
@@ -688,7 +1128,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-van-rysel-rcr-f"
     },
     {
       "id": "ridley",
@@ -699,7 +1145,7 @@
       "weight": 8.13,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-ridley-noah-fast-3-0",
       "spec": "Ultegra Di2",
       "raw": {
         "rider": 279.24,
@@ -723,7 +1169,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-ridley-noah-fast-3-0"
     },
     {
       "id": "dare",
@@ -734,7 +1186,7 @@
       "weight": 7.8,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-dare-velocity-ace-afo",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 278.76,
@@ -758,7 +1210,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": "正文純車 63.48 W 與個車表 63.81 W 衝突；這裡採功率表，省瓦另保留作者合併圖 37.97 W。"
+      "note": "正文純車 63.48 W 與個車表 63.81 W 衝突；這裡採功率表，省瓦另保留作者合併圖 37.97 W。",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-dare-velocity-ace-afo"
     },
     {
       "id": "y1",
@@ -769,7 +1227,7 @@
       "weight": 7.68,
       "weightKind": "文章公布受測車重",
       "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-colnago-y1rs",
       "spec": "Dura-Ace Di2",
       "raw": {
         "rider": 276.78,
@@ -793,7 +1251,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件是否納入未明示，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-colnago-y1rs"
     },
     {
       "id": "one",
@@ -804,7 +1268,7 @@
       "weight": 7.35,
       "weightKind": "文章公布受測車重",
       "weightNote": "不含踏板、水壺架。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-factor-prototype",
       "spec": "Dura-Ace Di2；Black Inc 62",
       "raw": {
         "rider": 273.17,
@@ -828,7 +1292,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": "前量產原型，不視為市售 ONE 完全相同配置。"
+      "note": "前量產原型，不視為市售 ONE 完全相同配置。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依來源不含踏板及附件，無已知需扣項目。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-factor-prototype"
     },
     {
       "id": "s55",
@@ -838,8 +1308,8 @@
       "year": 2025,
       "weight": 7.46,
       "weightKind": "文章公布受測車重",
-      "weightNote": "原文列出重量；附件秤重口徑未逐車明示。",
-      "weightSource": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/",
+      "weightNote": "不含踏板、水壺及水壺架；同媒體個車風洞文章已確認。",
+      "weightSource": "https://www.cyclingnews.com/bikes/pro-bikes/how-fast-is-the-new-cervelo-s5-we-hired-a-wind-tunnel-to-find-out/",
       "spec": "SRAM Red AXS XPLR 1×",
       "raw": {
         "rider": 273.12,
@@ -863,7 +1333,13 @@
         "wheels": 0.33
       },
       "source": "cn25",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "同媒體個車文章明示不含踏板、水壺及水壺架，維持原重。"
+      },
+      "testUrl": "https://www.cyclingnews.com/features/wind-tunnel-tested-12-aero-bikes-2025/#section-cervelo-s5"
     },
     {
       "id": "look3",
@@ -897,7 +1373,19 @@
       },
       "source": "look3",
       "date": "2026-11-05",
-      "note": "換輪效益僅適用於純車測試。"
+      "note": "換輪效益僅適用於純車測試。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "碼錶座",
+            "grams": 40,
+            "kind": "estimate",
+            "reason": "一體碼錶座以約 40 g 估計，非原件實秤。"
+          }
+        ],
+        "note": "依下列項目估計共扣 40 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      }
     },
     {
       "id": "melee2",
@@ -931,7 +1419,19 @@
       },
       "source": "melee2",
       "date": "2026-09-10",
-      "note": "換輪效益僅適用於純車測試。"
+      "note": "換輪效益僅適用於純車測試。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "水壺架兩個",
+            "grams": 30,
+            "kind": "estimate",
+            "reason": "原件重量未知，按輕量碳纖架每個約 15 g、兩個 30 g 估計。"
+          }
+        ],
+        "note": "依下列項目估計共扣 30 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      }
     },
     {
       "id": "ad9",
@@ -965,7 +1465,32 @@
       },
       "source": "ad9",
       "date": "2026-01-13",
-      "note": "換輪效益僅適用於純車測試。 原文方法段含人重複性為 ±2.80 W，結果敘述又說約 ±3.5 W；此處保留方法數字，注意兩段不一致。"
+      "note": "換輪效益僅適用於純車測試。 原文方法段含人重複性為 ±2.80 W，結果敘述又說約 ±3.5 W；此處保留方法數字，注意兩段不一致。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知踏板型號，以一對 230 g 碳纖公路踏板估計；非原件實秤。",
+            "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 30,
+            "kind": "estimate",
+            "reason": "原件重量未知，按輕量碳纖架每個約 15 g、兩個 30 g 估計。"
+          },
+          {
+            "label": "碼錶座",
+            "grams": 40,
+            "kind": "estimate",
+            "reason": "以約 40 g 估計。"
+          }
+        ],
+        "note": "依下列項目估計共扣 300 g。是否包含不明的其他配件維持原狀；不更換套件、輪組或輪胎。"
+      }
     },
     {
       "id": "tour-stromm",
@@ -990,7 +1515,12 @@
         "rider": 0.25
       },
       "source": "tour26",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依來源不含踏板及附件，無已知需扣項目。"
+      }
     },
     {
       "id": "tour-reacto",
@@ -1015,7 +1545,12 @@
         "rider": 0.25
       },
       "source": "tour26",
-      "note": "與 CN 的測試車及秤重不同，不共用數值。"
+      "note": "與 CN 的測試車及秤重不同，不共用數值。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依來源不含踏板及附件，無已知需扣項目。"
+      }
     },
     {
       "id": "tour-factor",
@@ -1040,7 +1575,12 @@
         "rider": 0.25
       },
       "source": "tour26",
-      "note": "摘要表 198.2 W 與註腳衝突；採正文原裝 202.3 W。換 DT 輪後 198.2 W，再拆前變後 196.8 W，不能對應到原裝重量。"
+      "note": "摘要表 198.2 W 與註腳衝突；採正文原裝 202.3 W。換 DT 輪後 198.2 W，再拆前變後 196.8 W，不能對應到原裝重量。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依來源不含踏板及附件，無已知需扣項目。"
+      }
     },
     {
       "id": "tour-ridley",
@@ -1065,7 +1605,771 @@
         "rider": 0.25
       },
       "source": "tour26",
-      "note": ""
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依來源不含踏板及附件，無已知需扣項目。"
+      }
+    },
+    {
+      "id": "seka",
+      "model": "Seka Spear (2026)",
+      "short": "Seka Spear",
+      "cohort": "cn26",
+      "session": "seka",
+      "year": 2026,
+      "date": "2026-01-28",
+      "weight": 6.88,
+      "weightKind": "風洞文章公布受測車重",
+      "weightNote": "風洞文章公布重量，附件是否納入未明示。",
+      "weightSource": "https://www.cyclingnews.com/bikes/this-chinese-brand-claims-theres-no-faster-all-round-road-frameset-on-the-market-heres-what-our-wind-tunnel-results-say/",
+      "spec": "原配 No.6 50/58 mm 輪組；附件秤重條件未說明",
+      "raw": {
+        "rider": null,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "僅收錄原文對當日基準省瓦；絕對功率未核實。",
+      "saving": {
+        "rider": 24.48,
+        "bike": 31.7,
+        "wheels": 30.46
+      },
+      "savingSource": {
+        "rider": "seka",
+        "bike": "seka",
+        "wheels": "seka"
+      },
+      "savingProvenance": {
+        "wheels": "derived from published stock saving and control-wheel delta"
+      },
+      "error": {
+        "rider": 2.8,
+        "bike": 0.58,
+        "wheels": 0.58
+      },
+      "source": "seka",
+      "testUrl": "https://www.cyclingnews.com/bikes/this-chinese-brand-claims-theres-no-faster-all-round-road-frameset-on-the-market-heres-what-our-wind-tunnel-results-say/",
+      "note": "統一 ENVE 輪組後慢 1.24 W；統一輪省瓦由 31.70 − 1.24 計算。",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件條件未知，維持來源重量。"
+      }
+    },
+    {
+      "id": "cinelli",
+      "model": "Cinelli Aeroscoop (2026)",
+      "short": "Cinelli",
+      "cohort": "cn26",
+      "session": "cinelli",
+      "year": 2026,
+      "date": "2026-01-22",
+      "weight": 7.96,
+      "weightKind": "風洞文章公布受測車重",
+      "weightNote": "風洞文章公布重量，附件是否納入未明示。",
+      "weightSource": "https://www.cyclingnews.com/bikes/cinelli-claims-its-new-aeroscoop-is-faster-than-a-tarmac-sl8-but-weve-checked-and-it-isnt-even-close/",
+      "spec": "Ultegra；Mavic Cosmic S42",
+      "raw": {
+        "rider": null,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "僅收錄原文對當日基準省瓦；絕對功率未核實。",
+      "saving": {
+        "rider": 13.6,
+        "bike": 24.56,
+        "wheels": 28.21
+      },
+      "savingSource": {
+        "rider": "cinelli",
+        "bike": "cinelli",
+        "wheels": "cinelli"
+      },
+      "savingProvenance": {
+        "wheels": "derived from published stock saving and control-wheel delta"
+      },
+      "error": {
+        "rider": 2.8,
+        "bike": 0.58,
+        "wheels": 0.58
+      },
+      "source": "cinelli",
+      "testUrl": "https://www.cyclingnews.com/bikes/cinelli-claims-its-new-aeroscoop-is-faster-than-a-tarmac-sl8-but-weve-checked-and-it-isnt-even-close/",
+      "note": "統一輪組省瓦由原配 24.56 + 換輪改善 3.65 計算。",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "附件條件未知，維持來源重量。"
+      }
+    },
+    {
+      "id": "melee1",
+      "model": "ENVE Melee 第一代 (2026)",
+      "short": "Melee v1",
+      "cohort": "cn26",
+      "session": "melee1",
+      "year": 2026,
+      "date": "2026-03-11",
+      "weight": null,
+      "weightKind": "同配置重量未核實",
+      "weightNote": "無可核實的同配置重量。",
+      "weightSource": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-can-the-four-year-old-enve-melee-stay-relevant-in-a-hyper-aero-landscape/",
+      "spec": "原配 SES 4.5／25 mm 前胎；控制 SES 4.5／28 mm 前胎",
+      "raw": {
+        "rider": null,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "僅收錄原文對當日基準省瓦；絕對功率未核實。",
+      "saving": {
+        "rider": 17.74,
+        "bike": 25.61,
+        "wheels": 26.92
+      },
+      "savingSource": {
+        "rider": "melee1",
+        "bike": "melee1",
+        "wheels": "melee1"
+      },
+      "savingProvenance": {
+        "wheels": "derived from published stock saving and control-wheel delta"
+      },
+      "error": {
+        "rider": 2.8,
+        "bike": 0.58,
+        "wheels": 0.58
+      },
+      "source": "melee1",
+      "testUrl": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-can-the-four-year-old-enve-melee-stay-relevant-in-a-hyper-aero-landscape/",
+      "note": "統一輪組省瓦由 25.61 + 1.31 計算。2022 美國作者私人評測車的 7.65 kg 未確認為同一受測車，不套入。",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "同受測配置重量未核實；保留空力數據，不繪製重量散點。"
+      }
+    },
+    {
+      "id": "felt",
+      "model": "Felt Nexar FRD 原型（60 mm 輪組） (2026)",
+      "short": "Nexar 原型",
+      "cohort": "cn26",
+      "session": "felt",
+      "year": 2026,
+      "date": "2026-03-20",
+      "weight": 7.12,
+      "weightKind": "另篇評測實秤",
+      "weightNote": "配對騎乘評測，含踏板、水壺架、碼錶座、30 mm 胎與封胎液；原型 60 mm 輪組。",
+      "weightSource": "https://www.cyclingnews.com/bikes/felt-nexar-review/",
+      "spec": "Vision 60 mm 原型輪組；配對騎乘重量使用 30 mm 胎",
+      "raw": {
+        "rider": null,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "僅收錄原文對當日基準省瓦；絕對功率未核實。",
+      "saving": {
+        "rider": 20.21,
+        "bike": 36.59,
+        "wheels": 33.8
+      },
+      "savingSource": {
+        "rider": "felt",
+        "bike": "felt",
+        "wheels": "felt"
+      },
+      "savingProvenance": {
+        "wheels": "derived from published stock saving and control-wheel delta"
+      },
+      "error": {
+        "rider": 2.8,
+        "bike": 0.58,
+        "wheels": 0.58
+      },
+      "source": "felt",
+      "testUrl": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-felt-nexar/",
+      "note": "統一輪省瓦由 36.59 − 2.79 計算。量產版為 45 mm 輪組，不能視為本筆相同配置。",
+      "weightAdjustment": {
+        "status": "estimated",
+        "items": [
+          {
+            "label": "踏板一對",
+            "grams": 230,
+            "kind": "estimate",
+            "reason": "未知型號，按一對 230 g 碳纖公路踏板估計。"
+          },
+          {
+            "label": "水壺架兩個",
+            "grams": 30,
+            "kind": "estimate",
+            "reason": "原件重量未知，按每個 15 g 估計。"
+          },
+          {
+            "label": "碼錶座",
+            "grams": 40,
+            "kind": "estimate",
+            "reason": "原件重量未知，以 40 g 估計。"
+          }
+        ],
+        "note": "估計共扣 300 g；不換算輪胎、輪組及封胎液重量。"
+      }
+    },
+    {
+      "id": "sse5",
+      "model": "Cannondale SuperSix EVO LAB71 Gen5 (2026)",
+      "short": "SuperSix G5",
+      "cohort": "cn26",
+      "session": "sse5",
+      "year": 2026,
+      "date": "2026-02-17",
+      "weight": null,
+      "weightKind": "同配置重量未核實",
+      "weightNote": "無可核實的同配置重量。",
+      "weightSource": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-how-does-the-new-cannondale-supersix-evo-compare-to-its-superbike-rivals-and-the-old-one/",
+      "spec": "LAB71 風洞受測配置；重量未核實",
+      "raw": {
+        "rider": null,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "僅收錄原文對當日基準省瓦；絕對功率未核實。",
+      "saving": {
+        "rider": 20.75,
+        "bike": 34.79,
+        "wheels": 35.96
+      },
+      "savingSource": {
+        "rider": "sse5",
+        "bike": "sse5",
+        "wheels": "sse5"
+      },
+      "savingProvenance": {
+        "wheels": "derived from published stock saving and control-wheel delta"
+      },
+      "error": {
+        "rider": 2.8,
+        "bike": 0.58,
+        "wheels": 0.58
+      },
+      "source": "sse5",
+      "testUrl": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-how-does-the-new-cannondale-supersix-evo-compare-to-its-superbike-rivals-and-the-old-one/",
+      "note": "採原文直接公布含人省瓦 20.75 W；同文「比 S5 慢 6.5 W」與其算術不一致。統一輪由 34.79 + 1.17 計算。另篇 7.7 kg 是低階配置，不套入。",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "同受測配置重量未核實；保留空力數據，不繪製重量散點。"
+      }
+    },
+    {
+      "id": "wilier",
+      "model": "Wilier Filante SLR ID2 (2026)",
+      "short": "Filante ID2",
+      "cohort": "cn26",
+      "session": "wilier",
+      "year": 2026,
+      "date": "2026-01-08",
+      "weight": null,
+      "weightKind": "同配置重量未核實",
+      "weightNote": "無可核實的同配置重量。",
+      "weightSource": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-is-the-wilier-filante-slr-id2-really-the-fastest-in-the-worldtour-landscape/",
+      "spec": "Miche Kleos 50；原文 Aerokit 配置",
+      "raw": {
+        "rider": null,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "僅收錄原文對當日基準省瓦；絕對功率未核實。",
+      "saving": {
+        "rider": 24.5,
+        "bike": 34.54,
+        "wheels": 35.58
+      },
+      "savingSource": {
+        "rider": "wilier",
+        "bike": "wilier",
+        "wheels": "wilier"
+      },
+      "savingProvenance": {
+        "wheels": "derived from published stock saving and control-wheel delta"
+      },
+      "error": {
+        "rider": 2.8,
+        "bike": 0.58,
+        "wheels": 0.58
+      },
+      "source": "wilier",
+      "testUrl": "https://www.cyclingnews.com/bikes/wind-tunnel-tested-is-the-wilier-filante-slr-id2-really-the-fastest-in-the-worldtour-landscape/",
+      "note": "統一輪省瓦由 34.54 + 1.04 計算。官方約 7.3 kg 為另配置宣稱，未當成風洞實秤。",
+      "weightAdjustment": {
+        "status": "unknown",
+        "items": [],
+        "note": "同受測配置重量未核實；保留空力數據，不繪製重量散點。"
+      }
+    },
+    {
+      "id": "tour25-sse",
+      "model": "Cannondale SuperSix EVO LAB71 (TOUR)",
+      "short": "SuperSix EVO LAB71",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 6.81,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/cannondale-supersix-evo-lab71-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；Reserve 42/49 Turbulent Aero；Vittoria Corsa Pro TLR 29 mm",
+      "raw": {
+        "rider": 210,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-sse",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/cannondale-supersix-evo-lab71-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-aeroad",
+      "model": "Canyon Aeroad CFR AXS (TOUR)",
+      "short": "Canyon Aeroad CFR AXS",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 7.12,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/canyon-aeroad-cfr-axs-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；Zipp 545 NSW（原文名稱）；Pirelli P Zero Race TLR 28 mm",
+      "raw": {
+        "rider": 204,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-aeroad",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/canyon-aeroad-cfr-axs-das-wettkampf-rennrad-im-test/",
+      "note": "原文輪組名稱為 Zipp 545 NSW，保留來源寫法，未改為其他型號。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-cube",
+      "model": "Cube Litening Aero C:68 SLX (TOUR)",
+      "short": "Cube Litening Aero C:68 SLX",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 7.34,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/cube-litening-aero-c68-slx-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；Newmen Streem S.60/S.66；GP5000 S TR 28 mm",
+      "raw": {
+        "rider": 208,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-cube",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/cube-litening-aero-c68-slx-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-ostro",
+      "model": "Factor OSTRO VAM (TOUR)",
+      "short": "Factor OSTRO VAM",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 6.86,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/factor-ostro-vam-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；Black Inc 48/58；GP5000 S TR 25 mm",
+      "raw": {
+        "rider": 206,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-ostro",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/factor-ostro-vam-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-propel",
+      "model": "Giant Propel Advanced SL (TOUR)",
+      "short": "Giant Propel",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 6.7,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/giant-propel-advanced-sl-der-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；Cadex 50 Ultra；Cadex Aero 25 mm",
+      "raw": {
+        "rider": 209,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-propel",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/giant-propel-advanced-sl-der-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-dogma",
+      "model": "Pinarello Dogma F (TOUR)",
+      "short": "Pinarello Dogma F",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 6.93,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/pinarello-dogma-f-das-wettkampf-rennrad-im-test/",
+      "spec": "Dura-Ace 2×；Princeton Peak 4550；GP5000 S TR 28 mm",
+      "raw": {
+        "rider": 209,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-dogma",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/pinarello-dogma-f-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-rose",
+      "model": "Rose XLite Unltd Dura-Ace Di2 (TOUR)",
+      "short": "Rose XLite Unltd",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 7.16,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/rose-xlite-unltd-dura-ace-di2-das-wettkampf-rennrad-im-test/",
+      "spec": "Dura-Ace 2×；DT ARC 1100 Dicut 62；GP5000 S TR 25 mm",
+      "raw": {
+        "rider": 213,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-rose",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/rose-xlite-unltd-dura-ace-di2-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-foil",
+      "model": "Scott Foil RC Ultimate (TOUR)",
+      "short": "Scott Foil RC Ultimate",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 6.94,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/scott-foil-rc-ultimate-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；Syncros Capital SL Aero 60；Schwalbe Pro One Aero TLE 28 mm",
+      "raw": {
+        "rider": 203,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-foil",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/scott-foil-rc-ultimate-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-sl8",
+      "model": "Specialized S-Works Tarmac SL8 (TOUR)",
+      "short": "Tarmac SL8",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 6.55,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/specialized-s-works-tarmac-sl-8-das-wettkampf-rennrad-im-test/",
+      "spec": "Dura-Ace 2×；Roval Rapide CLX II；S-Works Turbo RapidAir 26 mm",
+      "raw": {
+        "rider": 209,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-sl8",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/specialized-s-works-tarmac-sl-8-das-wettkampf-rennrad-im-test/",
+      "note": "受測為極薄黑色塗裝車架組裝，原文指出彩色成車可能較重。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-stevens",
+      "model": "Stevens Arcalis (TOUR)",
+      "short": "Stevens Arcalis",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 7.13,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/stevens-arcalis-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；DT ARC 1100 Dicut 50；GP5000 TT TR 25 mm",
+      "raw": {
+        "rider": 209,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-stevens",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/stevens-arcalis-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-storck",
+      "model": "Storck Aerfast.5 Pro (TOUR)",
+      "short": "Storck Aerfast.5 Pro",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 7.29,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/storck-aerfast5-pro-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 1×；DT ARC 1100 Dicut 52；Aero 111 26／GP5000 28 mm",
+      "raw": {
+        "rider": 198,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-storck",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/storck-aerfast5-pro-das-wettkampf-rennrad-im-test/",
+      "note": "不同於後續 195 W／6.89 kg 的另一配置。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-madone",
+      "model": "Trek Madone SLR9 AXS (TOUR)",
+      "short": "Trek Madone SLR9 AXS",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 7.12,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/trek-madone-slr-9-axs-das-wettkampf-rennrad-im-test/",
+      "spec": "SRAM Red AXS 2×；Bontrager Aeolus RSL 51；Pirelli P Zero Race TLR 28 mm",
+      "raw": {
+        "rider": 216,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-madone",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/trek-madone-slr-9-axs-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tour25-rcr",
+      "model": "Van Rysel RCR Pro (TOUR)",
+      "short": "Van Rysel RCR Pro",
+      "cohort": "tour25",
+      "year": 2025,
+      "weight": 6.9,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/van-rysel-rcr-pro-das-wettkampf-rennrad-im-test/",
+      "spec": "Dura-Ace 2×；Swiss Side Hadron 500；Aero 111 26／GP5000 28 mm",
+      "raw": {
+        "rider": 207,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tour25-rcr",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/van-rysel-rcr-pro-das-wettkampf-rennrad-im-test/",
+      "note": "",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tourArchive-y1",
+      "model": "Colnago Y1Rs（原配 Vision SC45） (TOUR)",
+      "short": "Colnago Y1Rs（原配 Vision SC45）",
+      "cohort": "tourArchive",
+      "year": 2025,
+      "weight": 7.44,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/colnago-y1rs-test/",
+      "spec": "SRAM Red AXS 2×；Vision SC45；Pirelli P Zero Race TLR 28 mm",
+      "raw": {
+        "rider": 204,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tourArchive-y1",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/colnago-y1rs-test/",
+      "note": "199 W 為改輪胎與輪組後的結果，不對應本筆原配車。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tourArchive-s5",
+      "model": "Cervélo S5 2025（Dura-Ace 2×） (TOUR)",
+      "short": "Cervélo S5 2025（Dura-Ace 2×）",
+      "cohort": "tourArchive",
+      "year": 2025,
+      "weight": 7.52,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/cervelo-s5-test-neuer-reinrassiger-aero-bolide/",
+      "spec": "Dura-Ace 2×；Reserve 57/64 TA；Vittoria Corsa Pro TLR 29 mm",
+      "raw": {
+        "rider": 204,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tourArchive-s5",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/cervelo-s5-test-neuer-reinrassiger-aero-bolide/",
+      "note": "與 Cyclingnews 的 Red XPLR 1× 配置不同。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
+    },
+    {
+      "id": "tourArchive-simplon",
+      "model": "Simplon Pride II (TOUR)",
+      "short": "Simplon Pride II",
+      "cohort": "tourArchive",
+      "year": 2022,
+      "weight": 7.8,
+      "weightKind": "TOUR 原文實秤",
+      "weightNote": "TOUR 通用規範為無踏板及附件；個車文章未逐件列附件，維持來源重量。",
+      "weightSource": "https://www.tour-magazin.de/rennraeder/aero/das-schnellste-rennrad-der-welt-duell-simplon-gegen-storck/",
+      "spec": "Dura-Ace Di2；DT ARC 1100 Dicut 62；Schwalbe Pro One 25 mm",
+      "raw": {
+        "rider": 199,
+        "bike": null,
+        "wheels": null
+      },
+      "rawProvenance": "TOUR 原文 45 km/h 風阻功率；活動腿部模型，不含上半身。",
+      "saving": {},
+      "savingSource": {},
+      "error": {},
+      "source": "tourArchive-simplon",
+      "testUrl": "https://www.tour-magazin.de/rennraeder/aero/das-schnellste-rennrad-der-welt-duell-simplon-gegen-storck/",
+      "note": "原文發表於 2022-02-21；重量公布至 0.1 kg，不代表克級實秤精度。",
+      "weightAdjustment": {
+        "status": "unchanged",
+        "items": [],
+        "note": "依 TOUR 無踏板及附件的一般秤重規範，無額外扣重。"
+      }
     }
   ],
   "coverage": [
@@ -1082,16 +2386,28 @@
       "url": "https://www.cyclingnews.com/bikes/road/wind-tunnel-tested-the-uci-illegal-merida-reacto-one-was-designed-to-beat-the-wind-tunnel-tests-it-failed-but-thats-only-half-the-story/"
     },
     {
-      "model": "TOUR 2026 更多車款榜單",
-      "status": "缺完整重量或配置資料",
-      "detail": "原始榜單還有 Storck Aerfast.5、Simplon Pride2、RCR-F、Foil、Aeroad、S5、Y1Rs 等。部分只公布整數瓦或重量不全，且個別規格與正文矛盾，未納入散點圖。",
-      "url": "https://www.tour-magazin.de/rennraeder/aero/das-tour-aerodynamik-ranking-2026-das-sind-die-elf-schnellsten-rennrader-der-welt/"
-    },
-    {
       "model": "廠商宣稱與未取得原始圖表",
       "status": "廠商宣稱及未核實資料",
       "detail": "LOOK 廠商宣稱 15 W @50 km/h、依 TOUR 方法估算 205 W，以及 X-Lab 比 Aeroad 省 0.4 W，均為廠商宣稱，未列入獨立測試資料。未核實的 CdA、當日絕對功率與統一輪組數值留空。",
       "url": "https://www.cyclingnews.com/bikes/road/x-lab-ad9-review/"
+    },
+    {
+      "model": "其他未收錄車款",
+      "status": "收錄範圍並非市場全車款",
+      "detail": "本工具僅收錄已查得可追溯風洞數據的特定配置。市售車款遠多於公開且可比較的測試；未測、未公布完整數據或缺同配置重量的車款，不能推定性能。缺重量的已核實空力紀錄仍列入表格。",
+      "url": "https://www.cyclingnews.com/features/cyclingnews-labs-a-complete-guide-to-all-our-industry-leading-in-depth-tech-tests/"
     }
-  ]
+  ],
+  "weightNormalization": {
+    "target": "扣除已知包含的踏板、水壺架、水壺及碼錶座；不更換套件或輪組。",
+    "policy": "配件種類已知但重量未知時估計扣重；是否包含不明時維持原重。估計不等於同配置實秤。",
+    "defaultsGrams": {
+      "pedalsPair": 230,
+      "unknownCagesPair": 30,
+      "vicoCagesPair": 50,
+      "bottlesPair": 100,
+      "computerMount": 40
+    },
+    "reference": "https://www.lookcycle.com/us-en/products/pedals/road/race/keo-blade-q-factor-53-mm"
+  }
 }
